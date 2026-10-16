@@ -23,7 +23,7 @@ router.get('/cash/current-shift', (req, res) => {
     const inTotal = movements.filter(m => m.type === 'in').reduce((s, m) => s + m.amount, 0);
     const outTotal = movements.filter(m => m.type === 'out').reduce((s, m) => s + m.amount, 0);
 
-    const ordersCount = db.prepare("SELECT COUNT(*) as count FROM orders WHERE shift_id = ? AND status = 'paid'").get(shift.id) as { count: number };
+    const ordersCount = db.prepare("SELECT COUNT(*) as count FROM orders WHERE shift_id = ? AND status IN ('paid', 'cancelled_app')").get(shift.id) as { count: number };
 
     const expectedCash = shift.initial_amount + shift.total_cash_sales + inTotal - outTotal;
 
@@ -174,7 +174,7 @@ router.get('/cash/shifts', (req, res) => {
     const { limit = 20 } = req.query;
     const shifts = db.prepare(`
       SELECT s.*, 
-             (SELECT COUNT(*) FROM orders WHERE shift_id = s.id AND status = 'paid') as orders_count
+             (SELECT COUNT(*) FROM orders WHERE shift_id = s.id AND status IN ('paid', 'cancelled_app')) as orders_count
       FROM cash_shifts s 
       ORDER BY s.id DESC LIMIT ?
     `).all(Number(limit));
@@ -196,7 +196,7 @@ router.get('/cash/shifts/:id', (req, res) => {
       SELECT o.*, t.name as table_name
       FROM orders o
       LEFT JOIN tables t ON o.table_id = t.id
-      WHERE o.shift_id = ? AND o.status = 'paid'
+      WHERE o.shift_id = ? AND o.status IN ('paid', 'cancelled_app')
       ORDER BY o.id ASC
     `).all(id);
 

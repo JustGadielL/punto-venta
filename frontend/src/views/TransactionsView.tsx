@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { api } from '../services/api';
 import { Order, PrintedTicket } from '../types';
-import { Receipt, Search, RotateCcw, Printer, X } from 'lucide-react';
+import { Receipt, Search, RotateCcw, Printer, X, Ban } from 'lucide-react';
 import { formatDateTime } from '../utils/dateUtils';
 import { customAlert, customConfirm } from '../utils/alert';
 
@@ -15,12 +15,12 @@ export const TransactionsView: React.FC<TransactionsViewProps> = ({ onShowTicket
   const [searchTerm, setSearchTerm] = useState('');
   const [selectedOrder, setSelectedOrder] = useState<Order | null>(null);
   const [loadingDetail, setLoadingDetail] = useState(false);
-  const [statusFilter, setStatusFilter] = useState<'all' | 'paid' | 'refunded'>('all');
+  const [statusFilter, setStatusFilter] = useState<'all' | 'paid' | 'refunded' | 'cancelled_app'>('all');
 
   const loadOrders = async () => {
     try {
       setLoading(true);
-      const data = await api.getOrders('paid,refunded');
+      const data = await api.getOrders('paid,refunded,cancelled_app');
       setOrders(data);
     } catch (e) {
       console.error(e);
@@ -52,6 +52,8 @@ export const TransactionsView: React.FC<TransactionsViewProps> = ({ onShowTicket
       case 'card': return 'Tarjeta';
       case 'transfer': return 'Transferencia';
       case 'delivery': return 'Aplicación';
+      case 'app': return 'Aplicación';
+      case 'mixed': return 'Combinado';
       default: return method;
     }
   };
@@ -144,6 +146,14 @@ export const TransactionsView: React.FC<TransactionsViewProps> = ({ onShowTicket
             >
               Reembolsos ({orders.filter(o => o.status === 'refunded').length})
             </button>
+            <button
+              onClick={() => setStatusFilter('cancelled_app')}
+              className={`flex-1 py-1.5 rounded-lg transition-colors ${
+                statusFilter === 'cancelled_app' ? 'bg-amber-600 text-white shadow' : 'text-slate-400 hover:text-slate-200'
+              }`}
+            >
+              Cancelados App ({orders.filter(o => o.status === 'cancelled_app').length})
+            </button>
           </div>
 
           <div className="flex-1 overflow-y-auto pr-2 flex flex-col gap-2">
@@ -167,9 +177,11 @@ export const TransactionsView: React.FC<TransactionsViewProps> = ({ onShowTicket
                     <span className={`px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wide ${
                       order.status === 'refunded' 
                         ? 'bg-rose-500/20 text-rose-400 border border-rose-500/30' 
+                        : order.status === 'cancelled_app'
+                        ? 'bg-amber-500/20 text-amber-400 border border-amber-500/30'
                         : 'bg-emerald-500/20 text-emerald-400 border border-emerald-500/30'
                     }`}>
-                      {order.status === 'refunded' ? 'Reembolsado' : 'Cobrado'}
+                      {order.status === 'refunded' ? 'Reembolsado' : (order.status === 'cancelled_app' ? 'Cancelado App' : 'Cobrado')}
                     </span>
                   </div>
                   <div className="flex justify-between items-end">
@@ -189,7 +201,7 @@ export const TransactionsView: React.FC<TransactionsViewProps> = ({ onShowTicket
                         {order.customer_name && <span>• {order.customer_name}</span>}
                       </div>
                     </div>
-                    <span className={`font-black text-base ${order.status === 'refunded' ? 'text-rose-400 line-through' : 'text-emerald-400'}`}>
+                    <span className={`font-black text-base ${order.status === 'refunded' ? 'text-rose-400 line-through' : (order.status === 'cancelled_app' ? 'text-amber-400' : 'text-emerald-400')}`}>
                       ${order.total.toFixed(2)}
                     </span>
                   </div>
@@ -210,9 +222,11 @@ export const TransactionsView: React.FC<TransactionsViewProps> = ({ onShowTicket
                     <span className={`px-2.5 py-0.5 rounded-full text-xs font-bold uppercase tracking-wide ${
                       selectedOrder.status === 'refunded'
                         ? 'bg-rose-500/20 text-rose-400 border border-rose-500/30'
+                        : selectedOrder.status === 'cancelled_app'
+                        ? 'bg-amber-500/20 text-amber-400 border border-amber-500/30'
                         : 'bg-emerald-500/20 text-emerald-400 border border-emerald-500/30'
                     }`}>
-                      {selectedOrder.status === 'refunded' ? 'Reembolsado' : 'Cobrado'}
+                      {selectedOrder.status === 'refunded' ? 'Reembolsado' : (selectedOrder.status === 'cancelled_app' ? 'Cancelado App' : 'Cobrado')}
                     </span>
                   </div>
                   <p className="text-sm text-slate-400 mt-1">
@@ -226,6 +240,25 @@ export const TransactionsView: React.FC<TransactionsViewProps> = ({ onShowTicket
                   >
                     <Printer className="w-4 h-4" /> Imprimir Copia
                   </button>
+                  {selectedOrder.status === 'paid' && (selectedOrder.type === 'delivery' || selectedOrder.payment_method === 'app' || /uber|rappi|didi/i.test(selectedOrder.customer_name || '')) && (
+                    <button 
+                      onClick={async () => {
+                        if (await customConfirm(`¿Marcar la orden #${selectedOrder.order_number} como Cancelada por App? Mantendrá su venta en Apps y cambiará su etiqueta a "Cancelado App".`)) {
+                          try {
+                            await api.cancelAppOrder(selectedOrder.id);
+                            customAlert('Orden marcada como Cancelado App');
+                            loadOrders();
+                            handleSelectOrder({ ...selectedOrder, status: 'cancelled_app' });
+                          } catch (err: any) {
+                            customAlert(err.message || 'Error al actualizar');
+                          }
+                        }
+                      }}
+                      className="px-4 py-2 bg-amber-950/40 border border-amber-900/60 hover:bg-amber-900/60 text-amber-400 rounded-xl text-xs font-bold flex items-center gap-2 transition-colors"
+                    >
+                      <Ban className="w-4 h-4" /> Marcar Cancelado App
+                    </button>
+                  )}
                   {selectedOrder.status !== 'refunded' && (
                     <button 
                       onClick={() => handleRefund(selectedOrder.id)} 
@@ -255,8 +288,22 @@ export const TransactionsView: React.FC<TransactionsViewProps> = ({ onShowTicket
                   </div>
                   <div className="bg-slate-950 border border-slate-800 rounded-2xl p-4">
                     <div className="text-[10px] font-bold text-slate-500 uppercase tracking-wide mb-1">Método de Pago</div>
-                    <div className="font-semibold text-slate-300 text-sm capitalize">
-                      {translatePaymentMethod(selectedOrder.payment_method || '')}
+                    <div className="font-semibold text-slate-300 text-sm">
+                      {selectedOrder.payment_method === 'mixed' && selectedOrder.payments && selectedOrder.payments.length > 0 ? (
+                        <div>
+                          <span className="text-amber-400 font-bold block mb-1">Pago Combinado:</span>
+                          <div className="flex flex-col gap-1 text-xs text-slate-400">
+                            {selectedOrder.payments.map((p, i) => (
+                              <div key={i} className="flex justify-between">
+                                <span>{translatePaymentMethod(p.method)}:</span>
+                                <span className="text-white font-bold">${p.amount.toFixed(2)}</span>
+                              </div>
+                            ))}
+                          </div>
+                        </div>
+                      ) : (
+                        <span className="capitalize">{translatePaymentMethod(selectedOrder.payment_method || '')}</span>
+                      )}
                     </div>
                   </div>
                 </div>

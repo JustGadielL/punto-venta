@@ -578,7 +578,7 @@ export class PrinterService {
     if (!shift) throw new Error(`Turno de caja #${shiftId} no encontrado`);
 
     const movements = db.prepare('SELECT * FROM cash_movements WHERE shift_id = ?').all(shiftId) as any[];
-    const orders = db.prepare("SELECT * FROM orders WHERE shift_id = ? AND status = 'paid'").all(shiftId) as any[];
+    const orders = db.prepare("SELECT * FROM orders WHERE shift_id = ? AND status IN ('paid', 'cancelled_app')").all(shiftId) as any[];
     const totalTips = orders.reduce((sum, o) => sum + (o.tip_amount || 0), 0);
 
     const width = settings.paper_width === '58mm' ? 32 : 42;

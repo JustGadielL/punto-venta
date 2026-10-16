@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { X, DollarSign, CreditCard, ArrowRightLeft, Check, AlertCircle, Percent, Sparkles, Store } from 'lucide-react';
+import { X, DollarSign, CreditCard, ArrowRightLeft, Check, AlertCircle, Percent, Sparkles, Store, Layers } from 'lucide-react';
 import confetti from 'canvas-confetti';
 import { api } from '../services/api';
 import { Order } from '../types';
@@ -13,7 +13,7 @@ interface CheckoutModalProps {
 export const CheckoutModal: React.FC<CheckoutModalProps> = ({ order, onClose, onSuccess }) => {
   if (!order) return null;
 
-  const [paymentMethod, setPaymentMethod] = useState<'cash' | 'card' | 'transfer' | 'app'>(order.type === 'delivery' ? 'app' : 'cash');
+  const [paymentMethod, setPaymentMethod] = useState<'cash' | 'card' | 'transfer' | 'app' | 'mixed'>(order.type === 'delivery' ? 'app' : 'cash');
   const [tipPercent, setTipPercent] = useState<number>(0);
   const [customTip, setCustomTip] = useState<string>('');
   const [discounts, setDiscounts] = useState<any[]>([]);
@@ -21,6 +21,14 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({ order, onClose, on
   const [tenderedStr, setTenderedStr] = useState<string>('');
   const [isSubmitting, setIsSubmitting] = useState<boolean>(false);
   const [errorMsg, setErrorMsg] = useState<string>('');
+
+  // Mixed / Split payment state
+  const [splitMethod1, setSplitMethod1] = useState<'cash' | 'card' | 'transfer'>('cash');
+  const [splitAmount1, setSplitAmount1] = useState<string>('');
+  const [splitTendered1, setSplitTendered1] = useState<string>('');
+
+  const [splitMethod2, setSplitMethod2] = useState<'cash' | 'card' | 'transfer'>('card');
+  const [splitTendered2, setSplitTendered2] = useState<string>('');
 
   useEffect(() => {
     api.getDiscounts()
@@ -40,7 +48,26 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({ order, onClose, on
     : totalToPay;
 
   const changeVal = Math.max(0, tenderedVal - totalToPay);
-  const isInsufficient = paymentMethod === 'cash' && tenderedVal < totalToPay;
+
+  // Mixed calculations
+  const val1 = splitAmount1 !== '' ? (parseFloat(splitAmount1) || 0) : 0;
+  const val2 = Math.max(0, Number((totalToPay - val1).toFixed(2)));
+
+  const tendered1 = splitMethod1 === 'cash' ? (splitTendered1 ? parseFloat(splitTendered1) || 0 : val1) : val1;
+  const change1 = Math.max(0, tendered1 - val1);
+  const isCash1Insufficient = splitMethod1 === 'cash' && val1 > 0 && tendered1 < val1;
+
+  const tendered2 = splitMethod2 === 'cash' ? (splitTendered2 ? parseFloat(splitTendered2) || 0 : val2) : val2;
+  const change2 = Math.max(0, tendered2 - val2);
+  const isCash2Insufficient = splitMethod2 === 'cash' && val2 > 0 && tendered2 < val2;
+
+  const isMixedValid = paymentMethod === 'mixed'
+    ? (val1 > 0 && val2 > 0 && Math.abs((val1 + val2) - totalToPay) < 0.01 && !isCash1Insufficient && !isCash2Insufficient)
+    : true;
+
+  const isInsufficient = paymentMethod === 'cash' 
+    ? (tenderedVal < totalToPay) 
+    : (paymentMethod === 'mixed' ? !isMixedValid : false);
 
   useEffect(() => {
     // Default cash amount tendered to empty so quick buttons can be used easily
@@ -71,7 +98,11 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({ order, onClose, on
 
   const handleConfirmCheckout = async () => {
     if (isInsufficient) {
-      setErrorMsg('El efectivo recibido es menor al total a pagar.');
+      if (paymentMethod === 'mixed') {
+        setErrorMsg('Revisa los montos combinados: deben sumar exactamente el total a pagar y el efectivo debe ser suficiente.');
+      } else {
+        setErrorMsg('El efectivo recibido es menor al total a pagar.');
+      }
       return;
     }
 
@@ -79,12 +110,33 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({ order, onClose, on
     setErrorMsg('');
 
     try {
-      const res = await api.checkoutOrder(order.id, {
+      const paymentPayload: any = {
         payment_method: paymentMethod,
-        amount_tendered: tenderedVal,
         tip_amount: tipVal,
         discount_amount: discountVal
-      });
+      };
+
+      if (paymentMethod === 'mixed') {
+        paymentPayload.payments = [
+          {
+            method: splitMethod1,
+            amount: val1,
+            amount_tendered: splitMethod1 === 'cash' ? tendered1 : val1,
+            change_amount: splitMethod1 === 'cash' ? change1 : 0
+          },
+          {
+            method: splitMethod2,
+            amount: val2,
+            amount_tendered: splitMethod2 === 'cash' ? tendered2 : val2,
+            change_amount: splitMethod2 === 'cash' ? change2 : 0
+          }
+        ];
+        paymentPayload.amount_tendered = (splitMethod1 === 'cash' ? tendered1 : val1) + (splitMethod2 === 'cash' ? tendered2 : val2);
+      } else {
+        paymentPayload.amount_tendered = tenderedVal;
+      }
+
+      const res = await api.checkoutOrder(order.id, paymentPayload);
 
       // Confetti effect
       try {
@@ -190,6 +242,23 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({ order, onClose, on
                 >
                   <Store className="w-5 h-5 shrink-0" />
                   <span>App</span>
+                </button>
+                <button
+                  type="button"
+                  onClick={() => {
+                    setPaymentMethod('mixed');
+                    if (!splitAmount1) {
+                      setSplitAmount1((Math.round(totalToPay / 2 * 100) / 100).toFixed(2));
+                    }
+                  }}
+                  className={`col-span-2 p-3 rounded-2xl border flex items-center justify-center gap-2.5 font-bold text-xs md:text-sm transition-all ${
+                    paymentMethod === 'mixed'
+                      ? 'bg-amber-600/20 border-amber-500 text-amber-400 ring-2 ring-amber-500/50 shadow-md shadow-amber-500/10'
+                      : 'bg-slate-800/60 border-slate-700 text-slate-300 hover:bg-slate-800'
+                  }`}
+                >
+                  <Layers className="w-5 h-5 shrink-0 text-amber-400" />
+                  <span>Combinar 2 Formas de Pago</span>
                 </button>
               </div>
             </div>
@@ -309,6 +378,158 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({ order, onClose, on
                   ))}
                 </div>
               </>
+            ) : paymentMethod === 'mixed' ? (
+              <div className="bg-slate-800/80 border border-slate-700 p-4 rounded-2xl flex flex-col gap-4 text-white">
+                <div className="flex items-center justify-between border-b border-slate-700/80 pb-2">
+                  <div className="flex items-center gap-2 text-amber-400">
+                    <Layers className="w-5 h-5" />
+                    <span className="font-bold text-sm">Pago Combinado (2 Medios)</span>
+                  </div>
+                  <span className="text-xs text-slate-400 font-medium">Total: ${totalToPay.toFixed(2)}</span>
+                </div>
+
+                {/* Pago 1 */}
+                <div className="p-3 bg-slate-900/80 border border-slate-700/70 rounded-xl space-y-2">
+                  <div className="flex justify-between items-center">
+                    <span className="text-xs font-bold text-orange-400 uppercase tracking-wide">Pago 1</span>
+                    <div className="flex gap-1">
+                      {(['cash', 'card', 'transfer'] as const).map(m => (
+                        <button
+                          key={m}
+                          type="button"
+                          onClick={() => setSplitMethod1(m)}
+                          className={`px-2 py-1 rounded text-[11px] font-bold uppercase transition-all ${
+                            splitMethod1 === m 
+                              ? 'bg-orange-500 text-white shadow'
+                              : 'bg-slate-800 text-slate-400 hover:text-white'
+                          }`}
+                        >
+                          {m === 'cash' ? 'Efectivo' : m === 'card' ? 'Tarjeta' : 'Transfer'}
+                        </button>
+                      ))}
+                    </div>
+                  </div>
+
+                  <div className="flex items-center gap-2">
+                    <span className="text-sm font-semibold text-slate-400">Monto:</span>
+                    <div className="relative flex-1">
+                      <span className="absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 text-sm font-bold">$</span>
+                      <input
+                        type="number"
+                        min="0"
+                        step="any"
+                        value={splitAmount1}
+                        onChange={e => setSplitAmount1(e.target.value)}
+                        placeholder="0.00"
+                        className="w-full bg-slate-950 border border-slate-700 rounded-lg pl-7 pr-3 py-1.5 text-white font-bold text-base focus:outline-none focus:border-orange-500"
+                      />
+                    </div>
+                    <button
+                      type="button"
+                      onClick={() => setSplitAmount1((Math.round(totalToPay / 2 * 100) / 100).toFixed(2))}
+                      className="px-2.5 py-1.5 bg-slate-800 hover:bg-slate-700 text-slate-300 rounded-lg text-xs font-semibold whitespace-nowrap border border-slate-700"
+                      title="Dividir en partes iguales"
+                    >
+                      50%
+                    </button>
+                  </div>
+
+                  {splitMethod1 === 'cash' && val1 > 0 && (
+                    <div className="pt-2 border-t border-slate-800/80 grid grid-cols-2 gap-2 text-xs">
+                      <div>
+                        <span className="text-slate-400 block mb-1">Efectivo recibido:</span>
+                        <input
+                          type="number"
+                          min="0"
+                          step="any"
+                          value={splitTendered1}
+                          onChange={e => setSplitTendered1(e.target.value)}
+                          placeholder={`$${val1.toFixed(2)}`}
+                          className="w-full bg-slate-950 border border-slate-700 rounded px-2 py-1 text-white font-bold"
+                        />
+                      </div>
+                      <div className="flex flex-col justify-end">
+                        <span className="text-slate-400 block mb-1">Cambio:</span>
+                        <span className={`font-bold text-sm ${isCash1Insufficient ? 'text-rose-400' : 'text-emerald-400'}`}>
+                          ${change1.toFixed(2)}
+                        </span>
+                      </div>
+                    </div>
+                  )}
+                </div>
+
+                {/* Pago 2 */}
+                <div className="p-3 bg-slate-900/80 border border-slate-700/70 rounded-xl space-y-2">
+                  <div className="flex justify-between items-center">
+                    <span className="text-xs font-bold text-blue-400 uppercase tracking-wide">Pago 2 (Restante)</span>
+                    <div className="flex gap-1">
+                      {(['cash', 'card', 'transfer'] as const).map(m => (
+                        <button
+                          key={m}
+                          type="button"
+                          onClick={() => setSplitMethod2(m)}
+                          className={`px-2 py-1 rounded text-[11px] font-bold uppercase transition-all ${
+                            splitMethod2 === m 
+                              ? 'bg-blue-500 text-white shadow'
+                              : 'bg-slate-800 text-slate-400 hover:text-white'
+                          }`}
+                        >
+                          {m === 'cash' ? 'Efectivo' : m === 'card' ? 'Tarjeta' : 'Transfer'}
+                        </button>
+                      ))}
+                    </div>
+                  </div>
+
+                  <div className="flex items-center justify-between bg-slate-950 px-3 py-2 rounded-lg border border-slate-800">
+                    <span className="text-xs text-slate-400">Monto restante automático:</span>
+                    <span className="text-lg font-black text-blue-400">${val2.toFixed(2)}</span>
+                  </div>
+
+                  {splitMethod2 === 'cash' && val2 > 0 && (
+                    <div className="pt-2 border-t border-slate-800/80 grid grid-cols-2 gap-2 text-xs">
+                      <div>
+                        <span className="text-slate-400 block mb-1">Efectivo recibido:</span>
+                        <input
+                          type="number"
+                          min="0"
+                          step="any"
+                          value={splitTendered2}
+                          onChange={e => setSplitTendered2(e.target.value)}
+                          placeholder={`$${val2.toFixed(2)}`}
+                          className="w-full bg-slate-950 border border-slate-700 rounded px-2 py-1 text-white font-bold"
+                        />
+                      </div>
+                      <div className="flex flex-col justify-end">
+                        <span className="text-slate-400 block mb-1">Cambio:</span>
+                        <span className={`font-bold text-sm ${isCash2Insufficient ? 'text-rose-400' : 'text-emerald-400'}`}>
+                          ${change2.toFixed(2)}
+                        </span>
+                      </div>
+                    </div>
+                  )}
+                </div>
+
+                {/* Status & Change Summary */}
+                <div className="pt-1 flex flex-col gap-1 text-xs">
+                  <div className="flex justify-between items-center px-1">
+                    <span className="text-slate-400">Suma total:</span>
+                    <span className={`font-bold ${isMixedValid ? 'text-emerald-400' : 'text-amber-400'}`}>
+                      ${(val1 + val2).toFixed(2)} / ${totalToPay.toFixed(2)}
+                    </span>
+                  </div>
+                  {(change1 > 0 || change2 > 0) && (
+                    <div className="flex justify-between items-center px-1 text-emerald-400 font-bold">
+                      <span>Cambio total a devolver:</span>
+                      <span className="text-base">${(change1 + change2).toFixed(2)}</span>
+                    </div>
+                  )}
+                  {(!isMixedValid && (val1 <= 0 || val2 <= 0)) && (
+                    <span className="text-rose-400 text-[11px] font-semibold mt-1">
+                      * Ingresa un monto para el Pago 1 mayor a $0 y menor al total.
+                    </span>
+                  )}
+                </div>
+              </div>
             ) : (
               <div className="bg-slate-800/80 border border-slate-700 p-6 rounded-2xl flex flex-col items-center justify-center text-center h-full">
                 {paymentMethod === 'card' ? (

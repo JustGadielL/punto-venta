@@ -470,6 +470,10 @@ router.post('/orders/:id/checkout', (req, res) => {
         else if (payment_method === 'delivery' || payment_method === 'app') totalDelivery = finalTotal;
       }
 
+      const actualPaymentMethod = (customPayments && customPayments.length > 1) 
+        ? 'mixed' 
+        : ((customPayments && customPayments[0]?.method) || payment_method);
+
       // 3. Mark order as paid
       db.prepare(`
         UPDATE orders
@@ -478,7 +482,7 @@ router.post('/orders/:id/checkout', (req, res) => {
             payment_method = ?,
             closed_at = CURRENT_TIMESTAMP
         WHERE id = ?
-      `).run(activeShift.id, payment_method, id);
+      `).run(activeShift.id, actualPaymentMethod, id);
 
       // 4. Update Shift accumulated sales
       db.prepare(`
@@ -592,14 +596,28 @@ router.post('/orders/:id/refund', (req, res) => {
       db.prepare("UPDATE orders SET status = 'refunded' WHERE id = ?").run(id);
 
       // Adjust shift totals
-      const method = order.payment_method;
-      let totalCash = method === 'cash' ? order.total : 0;
-      let totalCard = method === 'card' ? order.total : 0;
-      let totalTransfer = method === 'transfer' ? order.total : 0;
-      let totalDelivery = (method === 'delivery' || method === 'app') ? order.total : 0;
+      let totalCash = 0;
+      let totalCard = 0;
+      let totalTransfer = 0;
+      let totalDelivery = 0;
 
-      // Note: we just log a generic expense for refunds right now, but technically we should adjust the total_sales, but keeping the expense is better for audit trail.
-      // Actually we should decrement the sales to make it accurate, let's decrement sales.
+      const orderPayments = db.prepare('SELECT * FROM payments WHERE order_id = ?').all(id) as any[];
+      if (orderPayments && orderPayments.length > 0) {
+        for (const p of orderPayments) {
+          const pAmount = Number(p.amount);
+          if (p.method === 'cash') totalCash += pAmount;
+          else if (p.method === 'card') totalCard += pAmount;
+          else if (p.method === 'transfer') totalTransfer += pAmount;
+          else if (p.method === 'delivery' || p.method === 'app') totalDelivery += pAmount;
+        }
+      } else {
+        const method = order.payment_method;
+        if (method === 'cash') totalCash = order.total;
+        else if (method === 'card') totalCard = order.total;
+        else if (method === 'transfer') totalTransfer = order.total;
+        else if (method === 'delivery' || method === 'app') totalDelivery = order.total;
+      }
+
       db.prepare(`
         UPDATE cash_shifts
         SET total_sales = total_sales - ?,
@@ -621,6 +639,76 @@ router.post('/orders/:id/refund', (req, res) => {
     notifyShiftUpdated(updatedShift);
 
     res.json({ success: true, message: 'Orden reembolsada' });
+  } catch (err: any) {
+    res.status(500).json({ error: err.message });
+  }
+});
+
+// --- Cancel App Order (Billed to Platform) ---
+router.post('/orders/:id/cancel-app', (req, res) => {
+  try {
+    const { id } = req.params;
+    const order = db.prepare('SELECT * FROM orders WHERE id = ?').get(id) as any;
+    if (!order) return res.status(404).json({ error: 'Orden no encontrada' });
+    if (order.status === 'refunded') return res.status(400).json({ error: 'La orden ya fue reembolsada' });
+    if (order.status === 'cancelled_app') return res.status(400).json({ error: 'La orden ya está marcada como cancelada por app' });
+
+    const activeShift = db.prepare("SELECT * FROM cash_shifts WHERE status = 'open' ORDER BY id DESC LIMIT 1").get() as any;
+    if (!activeShift && order.status !== 'paid') {
+      return res.status(400).json({ error: 'Se requiere un turno de caja abierto para registrar la venta cobrada a la app.' });
+    }
+
+    const cancelAppTx = db.transaction(() => {
+      if (order.status !== 'paid') {
+        // Open order: finalize it, record payment to app, add to shift delivery sales
+        const finalTotal = recalculateOrder(Number(id));
+
+        db.prepare('DELETE FROM payments WHERE order_id = ?').run(id);
+        db.prepare(`
+          INSERT INTO payments (order_id, shift_id, amount, method, amount_tendered, change_amount)
+          VALUES (?, ?, ?, 'app', ?, 0)
+        `).run(id, activeShift.id, finalTotal, finalTotal);
+
+        db.prepare(`
+          UPDATE orders
+          SET status = 'cancelled_app',
+              shift_id = ?,
+              payment_method = 'app',
+              closed_at = CURRENT_TIMESTAMP
+          WHERE id = ?
+        `).run(activeShift.id, id);
+
+        db.prepare(`
+          UPDATE cash_shifts
+          SET total_sales = total_sales + ?,
+              total_delivery_sales = total_delivery_sales + ?
+          WHERE id = ?
+        `).run(finalTotal, finalTotal, activeShift.id);
+
+        if (order.table_id) {
+          db.prepare("UPDATE tables SET status = 'available', active_order_id = NULL, updated_at = CURRENT_TIMESTAMP WHERE id = ?").run(order.table_id);
+        }
+      } else {
+        // Order was already paid: keep sales in shift, simply mark status as cancelled_app
+        db.prepare("UPDATE orders SET status = 'cancelled_app' WHERE id = ?").run(id);
+      }
+    });
+
+    cancelAppTx();
+
+    const updatedOrder = db.prepare(`
+      SELECT o.*, t.name as table_name, t.number as table_number
+      FROM orders o
+      LEFT JOIN tables t ON o.table_id = t.id
+      WHERE o.id = ?
+    `).get(id) as any;
+
+    const updatedShift = activeShift ? db.prepare('SELECT * FROM cash_shifts WHERE id = ?').get(activeShift.id) : null;
+
+    notifyOrderUpdated(updatedOrder);
+    if (updatedShift) notifyShiftUpdated(updatedShift);
+
+    res.json({ success: true, message: 'Pedido marcado como cancelado por app (cobrado)', order: updatedOrder });
   } catch (err: any) {
     res.status(500).json({ error: err.message });
   }

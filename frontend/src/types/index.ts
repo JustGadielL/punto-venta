@@ -81,7 +81,7 @@ export interface Order {
   table_number?: number;
   type: 'dine_in' | 'take_out' | 'delivery' | 'pickup';
   customer_name: string;
-  status: 'pending' | 'in_preparation' | 'ready' | 'paid' | 'cancelled' | 'refunded';
+  status: 'pending' | 'in_preparation' | 'ready' | 'paid' | 'cancelled' | 'refunded' | 'cancelled_app';
   shift_id: number | null;
   subtotal: number;
   tax_rate: number;
@@ -89,7 +89,7 @@ export interface Order {
   discount_amount: number;
   tip_amount: number;
   total: number;
-  payment_method?: 'cash' | 'card' | 'transfer' | 'mixed';
+  payment_method?: 'cash' | 'card' | 'transfer' | 'app' | 'mixed';
   notes?: string;
   created_at: string;
   closed_at?: string;
@@ -103,7 +103,7 @@ export interface Payment {
   order_id: number;
   shift_id: number;
   amount: number;
-  method: 'cash' | 'card' | 'transfer';
+  method: 'cash' | 'card' | 'transfer' | 'app';
   amount_tendered?: number;
   change_amount?: number;
   created_at?: string;

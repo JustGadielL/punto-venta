@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { api } from '../services/api';
 import { Order, PrintedTicket } from '../types';
-import { ClipboardList, Search, Edit2, ShoppingBag, Clock, Store, Bike, Utensils, Printer, Trash2 } from 'lucide-react';
+import { ClipboardList, Search, Edit2, ShoppingBag, Clock, Store, Bike, Utensils, Printer, Trash2, Ban } from 'lucide-react';
 import { customConfirm, customAlert } from '../utils/alert';
 
 interface OrdersViewProps {
@@ -21,7 +21,7 @@ export const OrdersView: React.FC<OrdersViewProps> = ({ onSelectTableForPos, onS
     try {
       setLoading(true);
       const dataOpen = await api.getActiveOrders();
-      const dataClosed = await api.getOrders('paid,refunded');
+      const dataClosed = await api.getOrders('paid,refunded,cancelled_app');
       setOrders([...dataOpen, ...dataClosed]);
     } catch (e) {
       console.error(e);
@@ -58,12 +58,26 @@ export const OrdersView: React.FC<OrdersViewProps> = ({ onSelectTableForPos, onS
     }
   };
 
+  const handleCancelAppOrder = async (order: Order) => {
+    const confirmed = await customConfirm(
+      `¿Confirmar cancelación por App del pedido #${order.order_number}? El pedido NO se borrará; se registrará con la etiqueta "Cancelado App" y se sumará a las ventas de Apps.`
+    );
+    if (!confirmed) return;
+
+    try {
+      await api.cancelAppOrder(order.id);
+      await loadOrders();
+    } catch (err: any) {
+      customAlert(err.message || 'Error al cancelar pedido de app');
+    }
+  };
+
   const filteredOrders = orders.filter(o => {
     const matchesSearch = o.order_number.toString().includes(searchTerm) || 
                           (o.customer_name && o.customer_name.toLowerCase().includes(searchTerm.toLowerCase())) ||
                           (o.table_name && o.table_name.toLowerCase().includes(searchTerm.toLowerCase()));
-    if (tab === 'open') return matchesSearch && o.status !== 'paid' && o.status !== 'cancelled' && o.status !== 'refunded';
-    return matchesSearch && (o.status === 'paid' || o.status === 'refunded');
+    if (tab === 'open') return matchesSearch && o.status !== 'paid' && o.status !== 'cancelled' && o.status !== 'refunded' && o.status !== 'cancelled_app';
+    return matchesSearch && (o.status === 'paid' || o.status === 'refunded' || o.status === 'cancelled_app');
   });
 
   const getTypeIcon = (type: string) => {
@@ -190,8 +204,14 @@ export const OrdersView: React.FC<OrdersViewProps> = ({ onSelectTableForPos, onS
                   {/* Middle: Time / Status */}
                   <div className="flex flex-col justify-center items-center md:items-start border-l-0 md:border-l border-slate-700 pl-0 md:pl-6 w-full md:w-48 shrink-0">
                     {tab === 'closed' && (
-                      <span className={`px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wide mb-2 ${order.status === 'refunded' ? 'bg-rose-500/20 text-rose-400 border border-rose-500/30' : 'bg-emerald-500/20 text-emerald-400 border border-emerald-500/30'}`}>
-                        {order.status === 'refunded' ? 'Reembolsado' : 'Pagado'}
+                      <span className={`px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wide mb-2 ${
+                        order.status === 'refunded' 
+                          ? 'bg-rose-500/20 text-rose-400 border border-rose-500/30' 
+                          : order.status === 'cancelled_app'
+                          ? 'bg-amber-500/20 text-amber-400 border border-amber-500/30'
+                          : 'bg-emerald-500/20 text-emerald-400 border border-emerald-500/30'
+                      }`}>
+                        {order.status === 'refunded' ? 'Reembolsado' : (order.status === 'cancelled_app' ? 'Cancelado App' : 'Pagado')}
                       </span>
                     )}
                     {tab === 'open' ? (
@@ -236,6 +256,18 @@ export const OrdersView: React.FC<OrdersViewProps> = ({ onSelectTableForPos, onS
                           >
                             <Trash2 className="w-5 h-5" />
                           </button>
+                          {(order.type === 'delivery' || (order.customer_name && /uber|rappi|didi/i.test(order.customer_name))) && (
+                            <button 
+                              onClick={(e) => {
+                                e.stopPropagation();
+                                handleCancelAppOrder(order);
+                              }} 
+                              className="px-3 py-2 bg-amber-950/60 hover:bg-amber-900 border border-amber-800/60 rounded-xl transition-colors shadow text-amber-300 font-bold text-xs flex items-center gap-1.5" 
+                              title="Cancelar pedido por App sin borrar (se suma a venta de apps)"
+                            >
+                              <Ban className="w-4 h-4 text-amber-400" /> Cancelar App
+                            </button>
+                          )}
                           <button 
                             onClick={(e) => {
                               e.stopPropagation();

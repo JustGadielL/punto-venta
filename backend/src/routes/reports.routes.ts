@@ -28,14 +28,38 @@ router.get('/reports/sales', (req, res) => {
       SELECT 
         ${periodExpr} as period,
         ${labelExpr} as period_label,
-        COUNT(id) as total_orders,
-        COALESCE(SUM(total), 0) as total_sales,
-        COALESCE(SUM(CASE WHEN payment_method = 'cash' THEN total ELSE 0 END), 0) as cash_sales,
-        COALESCE(SUM(CASE WHEN payment_method = 'card' THEN total ELSE 0 END), 0) as card_sales,
-        COALESCE(SUM(CASE WHEN payment_method = 'transfer' THEN total ELSE 0 END), 0) as transfer_sales,
-        COALESCE(SUM(CASE WHEN payment_method IN ('delivery', 'app') THEN total ELSE 0 END), 0) as delivery_sales
-      FROM orders
-      WHERE status = 'paid'
+        COUNT(DISTINCT o.id) as total_orders,
+        COALESCE(SUM(o.total), 0) as total_sales,
+        COALESCE(SUM(CASE 
+          WHEN o.payment_method = 'mixed' THEN (
+            SELECT COALESCE(SUM(p.amount), 0) FROM payments p WHERE p.order_id = o.id AND p.method = 'cash'
+          )
+          WHEN o.payment_method = 'cash' THEN o.total 
+          ELSE 0 
+        END), 0) as cash_sales,
+        COALESCE(SUM(CASE 
+          WHEN o.payment_method = 'mixed' THEN (
+            SELECT COALESCE(SUM(p.amount), 0) FROM payments p WHERE p.order_id = o.id AND p.method = 'card'
+          )
+          WHEN o.payment_method = 'card' THEN o.total 
+          ELSE 0 
+        END), 0) as card_sales,
+        COALESCE(SUM(CASE 
+          WHEN o.payment_method = 'mixed' THEN (
+            SELECT COALESCE(SUM(p.amount), 0) FROM payments p WHERE p.order_id = o.id AND p.method = 'transfer'
+          )
+          WHEN o.payment_method = 'transfer' THEN o.total 
+          ELSE 0 
+        END), 0) as transfer_sales,
+        COALESCE(SUM(CASE 
+          WHEN o.payment_method = 'mixed' THEN (
+            SELECT COALESCE(SUM(p.amount), 0) FROM payments p WHERE p.order_id = o.id AND p.method IN ('delivery', 'app')
+          )
+          WHEN o.payment_method IN ('delivery', 'app') OR o.status = 'cancelled_app' THEN o.total 
+          ELSE 0 
+        END), 0) as delivery_sales
+      FROM orders o
+      WHERE o.status IN ('paid', 'cancelled_app')
       GROUP BY period
       ORDER BY period DESC
       LIMIT 100

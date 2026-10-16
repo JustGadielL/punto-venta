@@ -1,0 +1,5602 @@
+{
+  "version": 1,
+  "createdAt": "2026-10-07T01:21:33.893Z",
+  "categories": [
+    {
+      "id": 1,
+      "name": "Entradas",
+      "icon": "Utensils",
+      "color": "#f97316",
+      "sort_order": 1
+    },
+    {
+      "id": 2,
+      "name": "Alitas y Boneless",
+      "icon": "Flame",
+      "color": "#ef4444",
+      "sort_order": 2
+    },
+    {
+      "id": 3,
+      "name": "Hamburguesas",
+      "icon": "Burger",
+      "color": "#3b82f6",
+      "sort_order": 3
+    },
+    {
+      "id": 4,
+      "name": "Extras",
+      "icon": "PlusCircle",
+      "color": "#8b5cf6",
+      "sort_order": 4
+    },
+    {
+      "id": 5,
+      "name": "Hot Dogs",
+      "icon": "HotDog",
+      "color": "#ec4899",
+      "sort_order": 5
+    },
+    {
+      "id": 6,
+      "name": "Postres",
+      "icon": "Cake",
+      "color": "#10b981",
+      "sort_order": 6
+    },
+    {
+      "id": 7,
+      "name": "Cócteles sin alcohol",
+      "icon": "Coffee",
+      "color": "#14b8a6",
+      "sort_order": 7
+    },
+    {
+      "id": 8,
+      "name": "Malteadas",
+      "icon": "Cup",
+      "color": "#f43f5e",
+      "sort_order": 8
+    },
+    {
+      "id": 9,
+      "name": "Otros",
+      "icon": "MoreHorizontal",
+      "color": "#64748b",
+      "sort_order": 9
+    },
+    {
+      "id": 10,
+      "name": "Promociones",
+      "icon": "Tag",
+      "color": "#eab308",
+      "sort_order": 10
+    },
+    {
+      "id": 11,
+      "name": "bebidas ",
+      "icon": "Wine",
+      "color": "#10b981",
+      "sort_order": 0
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "category_id": 1,
+      "name": "Papas Gajo",
+      "description": "Papas gajo crujientes",
+      "price": 90,
+      "cost": 30,
+      "image_url": null,
+      "is_active": 1,
+      "is_kitchen": 1,
+      "sort_order": 1
+    },
+    {
+      "id": 2,
+      "category_id": 1,
+      "name": "Dedos de Queso",
+      "description": "Dedos de queso empanizados",
+      "price": 110,
+      "cost": 45,
+      "image_url": null,
+      "is_active": 1,
+      "is_kitchen": 1,
+      "sort_order": 2
+    },
+    {
+      "id": 3,
+      "category_id": 2,
+      "name": "Alitas 10 pz",
+      "description": "Alitas de pollo",
+      "price": 220,
+      "cost": 75,
+      "image_url": null,
+      "is_active": 1,
+      "is_kitchen": 1,
+      "sort_order": 1
+    },
+    {
+      "id": 4,
+      "category_id": 2,
+      "name": "Boneless 5 pz",
+      "description": "Boneless de pechuga",
+      "price": 120,
+      "cost": 50,
+      "image_url": null,
+      "is_active": 1,
+      "is_kitchen": 1,
+      "sort_order": 2
+    },
+    {
+      "id": 5,
+      "category_id": 3,
+      "name": "Hamburguesa Clásica",
+      "description": "Carne 100% res",
+      "price": 150,
+      "cost": 50,
+      "image_url": null,
+      "is_active": 1,
+      "is_kitchen": 1,
+      "sort_order": 1
+    },
+    {
+      "id": 7,
+      "category_id": 3,
+      "name": "Mega tapia ",
+      "description": "",
+      "price": 190,
+      "cost": 0,
+      "image_url": null,
+      "is_active": 1,
+      "is_kitchen": 1,
+      "sort_order": 0
+    },
+    {
+      "id": 8,
+      "category_id": 3,
+      "name": "Kruji burguer 🍔",
+      "description": "",
+      "price": 150,
+      "cost": 0,
+      "image_url": null,
+      "is_active": 1,
+      "is_kitchen": 1,
+      "sort_order": 0
+    },
+    {
+      "id": 9,
+      "category_id": 3,
+      "name": "Kruji salsa",
+      "description": "",
+      "price": 150,
+      "cost": 0,
+      "image_url": null,
+      "is_active": 1,
+      "is_kitchen": 1,
+      "sort_order": 0
+    },
+    {
+      "id": 10,
+      "category_id": 3,
+      "name": "Salchi burguer ",
+      "description": "",
+      "price": 160,
+      "cost": 0,
+      "image_url": null,
+      "is_active": 1,
+      "is_kitchen": 1,
+      "sort_order": 0
+    },
+    {
+      "id": 11,
+      "category_id": 3,
+      "name": "La champi",
+      "description": "",
+      "price": 160,
+      "cost": 0,
+      "image_url": null,
+      "is_active": 1,
+      "is_kitchen": 1,
+      "sort_order": 0
+    },
+    {
+      "id": 12,
+      "category_id": 3,
+      "name": "Tapia burguer ",
+      "description": "",
+      "price": 160,
+      "cost": 0,
+      "image_url": null,
+      "is_active": 1,
+      "is_kitchen": 1,
+      "sort_order": 0
+    },
+    {
+      "id": 13,
+      "category_id": 3,
+      "name": "Hawai",
+      "description": "",
+      "price": 150,
+      "cost": 0,
+      "image_url": null,
+      "is_active": 1,
+      "is_kitchen": 1,
+      "sort_order": 0
+    },
+    {
+      "id": 14,
+      "category_id": 9,
+      "name": "Costilla ",
+      "description": "",
+      "price": 240,
+      "cost": 0,
+      "image_url": null,
+      "is_active": 1,
+      "is_kitchen": 1,
+      "sort_order": 0
+    },
+    {
+      "id": 15,
+      "category_id": 9,
+      "name": "Tacos",
+      "description": "Bisteck",
+      "price": 60,
+      "cost": 0,
+      "image_url": null,
+      "is_active": 1,
+      "is_kitchen": 1,
+      "sort_order": 0
+    },
+    {
+      "id": 16,
+      "category_id": 9,
+      "name": "Taco",
+      "description": "Chorizo ",
+      "price": 60,
+      "cost": 0,
+      "image_url": null,
+      "is_active": 1,
+      "is_kitchen": 1,
+      "sort_order": 0
+    },
+    {
+      "id": 17,
+      "category_id": 9,
+      "name": "Burritos ",
+      "description": "Bisteck  o chorizo ",
+      "price": 130,
+      "cost": 0,
+      "image_url": null,
+      "is_active": 1,
+      "is_kitchen": 1,
+      "sort_order": 0
+    },
+    {
+      "id": 18,
+      "category_id": 1,
+      "name": "Quesabirria",
+      "description": "",
+      "price": 100,
+      "cost": 0,
+      "image_url": null,
+      "is_active": 1,
+      "is_kitchen": 1,
+      "sort_order": 0
+    },
+    {
+      "id": 19,
+      "category_id": 5,
+      "name": "Hot dog clásico ",
+      "description": "",
+      "price": 110,
+      "cost": 0,
+      "image_url": null,
+      "is_active": 1,
+      "is_kitchen": 1,
+      "sort_order": 0
+    },
+    {
+      "id": 20,
+      "category_id": 5,
+      "name": "Tocino dog",
+      "description": "",
+      "price": 130,
+      "cost": 0,
+      "image_url": null,
+      "is_active": 1,
+      "is_kitchen": 1,
+      "sort_order": 0
+    },
+    {
+      "id": 21,
+      "category_id": 5,
+      "name": "Pizza dog",
+      "description": "",
+      "price": 130,
+      "cost": 0,
+      "image_url": null,
+      "is_active": 1,
+      "is_kitchen": 1,
+      "sort_order": 0
+    },
+    {
+      "id": 22,
+      "category_id": 4,
+      "name": "Carne extra ",
+      "description": "",
+      "price": 30,
+      "cost": 0,
+      "image_url": null,
+      "is_active": 1,
+      "is_kitchen": 1,
+      "sort_order": 0
+    },
+    {
+      "id": 23,
+      "category_id": 4,
+      "name": "Papa al horno ",
+      "description": "",
+      "price": 90,
+      "cost": 0,
+      "image_url": null,
+      "is_active": 1,
+      "is_kitchen": 1,
+      "sort_order": 0
+    },
+    {
+      "id": 24,
+      "category_id": 4,
+      "name": "Papa al horno con carné ",
+      "description": "",
+      "price": 120,
+      "cost": 0,
+      "image_url": null,
+      "is_active": 1,
+      "is_kitchen": 1,
+      "sort_order": 0
+    },
+    {
+      "id": 25,
+      "category_id": 9,
+      "name": "Papa a la francesa ",
+      "description": "",
+      "price": 80,
+      "cost": 0,
+      "image_url": null,
+      "is_active": 1,
+      "is_kitchen": 1,
+      "sort_order": 0
+    },
+    {
+      "id": 26,
+      "category_id": 9,
+      "name": "Papas gajo",
+      "description": "",
+      "price": 90,
+      "cost": 0,
+      "image_url": null,
+      "is_active": 1,
+      "is_kitchen": 1,
+      "sort_order": 0
+    },
+    {
+      "id": 27,
+      "category_id": 1,
+      "name": "aros de cebolla ",
+      "description": "",
+      "price": 90,
+      "cost": 0,
+      "image_url": null,
+      "is_active": 1,
+      "is_kitchen": 1,
+      "sort_order": 0
+    },
+    {
+      "id": 28,
+      "category_id": 1,
+      "name": "nachos tradicionales ",
+      "description": "",
+      "price": 90,
+      "cost": 0,
+      "image_url": null,
+      "is_active": 1,
+      "is_kitchen": 1,
+      "sort_order": 0
+    },
+    {
+      "id": 29,
+      "category_id": 1,
+      "name": "nachos con carne ",
+      "description": "",
+      "price": 120,
+      "cost": 0,
+      "image_url": null,
+      "is_active": 1,
+      "is_kitchen": 1,
+      "sort_order": 0
+    },
+    {
+      "id": 30,
+      "category_id": 4,
+      "name": "aderezo extra ",
+      "description": "",
+      "price": 10,
+      "cost": 0,
+      "image_url": null,
+      "is_active": 1,
+      "is_kitchen": 1,
+      "sort_order": 0
+    },
+    {
+      "id": 31,
+      "category_id": 4,
+      "name": "apio y zanahoria ",
+      "description": "",
+      "price": 10,
+      "cost": 0,
+      "image_url": null,
+      "is_active": 1,
+      "is_kitchen": 1,
+      "sort_order": 0
+    },
+    {
+      "id": 32,
+      "category_id": 4,
+      "name": "salsa extra ",
+      "description": "",
+      "price": 15,
+      "cost": 0,
+      "image_url": null,
+      "is_active": 1,
+      "is_kitchen": 1,
+      "sort_order": 0
+    },
+    {
+      "id": 33,
+      "category_id": 4,
+      "name": "chiles toreados ",
+      "description": "",
+      "price": 20,
+      "cost": 0,
+      "image_url": null,
+      "is_active": 1,
+      "is_kitchen": 1,
+      "sort_order": 0
+    },
+    {
+      "id": 34,
+      "category_id": 4,
+      "name": "tocino ",
+      "description": "",
+      "price": 25,
+      "cost": 0,
+      "image_url": null,
+      "is_active": 1,
+      "is_kitchen": 1,
+      "sort_order": 0
+    },
+    {
+      "id": 35,
+      "category_id": 11,
+      "name": "refresco coca cola ",
+      "description": "",
+      "price": 35,
+      "cost": 0,
+      "image_url": null,
+      "is_active": 1,
+      "is_kitchen": 1,
+      "sort_order": 0
+    },
+    {
+      "id": 36,
+      "category_id": 11,
+      "name": "agua natural ",
+      "description": "",
+      "price": 25,
+      "cost": 0,
+      "image_url": null,
+      "is_active": 1,
+      "is_kitchen": 1,
+      "sort_order": 0
+    },
+    {
+      "id": 37,
+      "category_id": 7,
+      "name": "piña colada ",
+      "description": "",
+      "price": 70,
+      "cost": 0,
+      "image_url": null,
+      "is_active": 1,
+      "is_kitchen": 1,
+      "sort_order": 0
+    },
+    {
+      "id": 38,
+      "category_id": 7,
+      "name": "limonada ",
+      "description": "",
+      "price": 45,
+      "cost": 0,
+      "image_url": null,
+      "is_active": 1,
+      "is_kitchen": 1,
+      "sort_order": 0
+    },
+    {
+      "id": 39,
+      "category_id": 7,
+      "name": "naranjada ",
+      "description": "",
+      "price": 45,
+      "cost": 0,
+      "image_url": null,
+      "is_active": 1,
+      "is_kitchen": 1,
+      "sort_order": 0
+    },
+    {
+      "id": 40,
+      "category_id": 8,
+      "name": "cookies  cream ",
+      "description": "",
+      "price": 80,
+      "cost": 0,
+      "image_url": null,
+      "is_active": 1,
+      "is_kitchen": 1,
+      "sort_order": 0
+    },
+    {
+      "id": 41,
+      "category_id": 8,
+      "name": "vainilla",
+      "description": "",
+      "price": 80,
+      "cost": 0,
+      "image_url": null,
+      "is_active": 1,
+      "is_kitchen": 1,
+      "sort_order": 0
+    },
+    {
+      "id": 42,
+      "category_id": 8,
+      "name": "fresa ",
+      "description": "",
+      "price": 80,
+      "cost": 0,
+      "image_url": null,
+      "is_active": 1,
+      "is_kitchen": 1,
+      "sort_order": 0
+    },
+    {
+      "id": 43,
+      "category_id": 8,
+      "name": "chocolate ",
+      "description": "",
+      "price": 80,
+      "cost": 0,
+      "image_url": null,
+      "is_active": 1,
+      "is_kitchen": 1,
+      "sort_order": 0
+    },
+    {
+      "id": 45,
+      "category_id": 10,
+      "name": "Promo boneless",
+      "description": "20 boneless ",
+      "price": 380,
+      "cost": 0,
+      "image_url": null,
+      "is_active": 1,
+      "is_kitchen": 1,
+      "sort_order": 0
+    },
+    {
+      "id": 46,
+      "category_id": 10,
+      "name": "Promo alitas",
+      "description": "20 alitas ",
+      "price": 380,
+      "cost": 0,
+      "image_url": null,
+      "is_active": 1,
+      "is_kitchen": 1,
+      "sort_order": 0
+    },
+    {
+      "id": 47,
+      "category_id": 10,
+      "name": "Promo champi",
+      "description": "2 champi",
+      "price": 280,
+      "cost": 0,
+      "image_url": null,
+      "is_active": 1,
+      "is_kitchen": 1,
+      "sort_order": 0
+    },
+    {
+      "id": 48,
+      "category_id": 10,
+      "name": " Promo Hawai ",
+      "description": "2 hawai ",
+      "price": 270,
+      "cost": 0,
+      "image_url": null,
+      "is_active": 1,
+      "is_kitchen": 1,
+      "sort_order": 0
+    },
+    {
+      "id": 49,
+      "category_id": 10,
+      "name": "Promo Hot dog ",
+      "description": "Tocino dog 2 órdenes ",
+      "price": 220,
+      "cost": 0,
+      "image_url": null,
+      "is_active": 1,
+      "is_kitchen": 1,
+      "sort_order": 0
+    },
+    {
+      "id": 50,
+      "category_id": 10,
+      "name": "Promo kruji salsa",
+      "description": "2 kuji",
+      "price": 270,
+      "cost": 0,
+      "image_url": null,
+      "is_active": 1,
+      "is_kitchen": 1,
+      "sort_order": 0
+    },
+    {
+      "id": 51,
+      "category_id": 10,
+      "name": "Promo clasica",
+      "description": "2 clásicas",
+      "price": 270,
+      "cost": 0,
+      "image_url": null,
+      "is_active": 1,
+      "is_kitchen": 1,
+      "sort_order": 0
+    },
+    {
+      "id": 52,
+      "category_id": 10,
+      "name": "Promo salchi burguer ",
+      "description": "2 salchi burguer ",
+      "price": 280,
+      "cost": 0,
+      "image_url": null,
+      "is_active": 1,
+      "is_kitchen": 1,
+      "sort_order": 0
+    },
+    {
+      "id": 53,
+      "category_id": 10,
+      "name": "Promo Hot dog clásico ",
+      "description": "2 órdenes ",
+      "price": 220,
+      "cost": 0,
+      "image_url": null,
+      "is_active": 1,
+      "is_kitchen": 1,
+      "sort_order": 0
+    },
+    {
+      "id": 54,
+      "category_id": 10,
+      "name": "Promo pizza dog ",
+      "description": "2 órdenes pizza dog ",
+      "price": 220,
+      "cost": 0,
+      "image_url": null,
+      "is_active": 1,
+      "is_kitchen": 1,
+      "sort_order": 0
+    },
+    {
+      "id": 55,
+      "category_id": 10,
+      "name": "Promo alitas y papas ",
+      "description": "10 alitas + papas francesa ",
+      "price": 270,
+      "cost": 0,
+      "image_url": null,
+      "is_active": 1,
+      "is_kitchen": 1,
+      "sort_order": 0
+    },
+    {
+      "id": 56,
+      "category_id": 10,
+      "name": "Promo alitas+refresco+ papas",
+      "description": "5 alas +refresco sabor+papas francesa ",
+      "price": 200,
+      "cost": 0,
+      "image_url": null,
+      "is_active": 1,
+      "is_kitchen": 1,
+      "sort_order": 0
+    },
+    {
+      "id": 57,
+      "category_id": 10,
+      "name": "Promo kruji burguer ",
+      "description": "2 kuji burguer 🍔",
+      "price": 250,
+      "cost": 0,
+      "image_url": null,
+      "is_active": 1,
+      "is_kitchen": 1,
+      "sort_order": 0
+    },
+    {
+      "id": 58,
+      "category_id": 10,
+      "name": "Promoción burritos ",
+      "description": "Orden burritos",
+      "price": 100,
+      "cost": 0,
+      "image_url": null,
+      "is_active": 1,
+      "is_kitchen": 1,
+      "sort_order": 0
+    },
+    {
+      "id": 59,
+      "category_id": 10,
+      "name": "Promo tacos ",
+      "description": "3 tacos bisteck ",
+      "price": 135,
+      "cost": 0,
+      "image_url": null,
+      "is_active": 1,
+      "is_kitchen": 1,
+      "sort_order": 0
+    },
+    {
+      "id": 60,
+      "category_id": 2,
+      "name": "Alitas 5 pzs",
+      "description": "5 piezas ",
+      "price": 120,
+      "cost": 0,
+      "image_url": null,
+      "is_active": 1,
+      "is_kitchen": 1,
+      "sort_order": 0
+    },
+    {
+      "id": 61,
+      "category_id": 2,
+      "name": "Pieza Alitas",
+      "description": "1 pieza",
+      "price": 22,
+      "cost": 0,
+      "image_url": null,
+      "is_active": 1,
+      "is_kitchen": 1,
+      "sort_order": 0
+    },
+    {
+      "id": 62,
+      "category_id": 2,
+      "name": "Pieza boneless",
+      "description": "Pieza ",
+      "price": 24,
+      "cost": 0,
+      "image_url": null,
+      "is_active": 1,
+      "is_kitchen": 1,
+      "sort_order": 0
+    },
+    {
+      "id": 63,
+      "category_id": 10,
+      "name": "Paquete boneless papas",
+      "description": "Boneless más papas ",
+      "price": 270,
+      "cost": 0,
+      "image_url": null,
+      "is_active": 1,
+      "is_kitchen": 1,
+      "sort_order": 0
+    },
+    {
+      "id": 64,
+      "category_id": 11,
+      "name": "Naranjada",
+      "description": "",
+      "price": 45,
+      "cost": 0,
+      "image_url": null,
+      "is_active": 1,
+      "is_kitchen": 1,
+      "sort_order": 0
+    },
+    {
+      "id": 65,
+      "category_id": 11,
+      "name": "Limonada",
+      "description": "",
+      "price": 45,
+      "cost": 0,
+      "image_url": null,
+      "is_active": 1,
+      "is_kitchen": 1,
+      "sort_order": 0
+    },
+    {
+      "id": 66,
+      "category_id": 11,
+      "name": "Piña colada",
+      "description": "",
+      "price": 70,
+      "cost": 0,
+      "image_url": null,
+      "is_active": 1,
+      "is_kitchen": 0,
+      "sort_order": 0
+    },
+    {
+      "id": 67,
+      "category_id": 2,
+      "name": "Boneless ",
+      "description": "10 pz",
+      "price": 220,
+      "cost": 0,
+      "image_url": null,
+      "is_active": 1,
+      "is_kitchen": 1,
+      "sort_order": 0
+    },
+    {
+      "id": 68,
+      "category_id": 11,
+      "name": "Promo costilla",
+      "description": "",
+      "price": 200,
+      "cost": 0,
+      "image_url": null,
+      "is_active": 1,
+      "is_kitchen": 1,
+      "sort_order": 0
+    },
+    {
+      "id": 69,
+      "category_id": 11,
+      "name": "Clasica",
+      "description": "",
+      "price": 150,
+      "cost": 0,
+      "image_url": null,
+      "is_active": 1,
+      "is_kitchen": 1,
+      "sort_order": 0
+    },
+    {
+      "id": 70,
+      "category_id": 10,
+      "name": "Promo quesabirria ",
+      "description": "6 tacos ",
+      "price": 170,
+      "cost": 0,
+      "image_url": null,
+      "is_active": 1,
+      "is_kitchen": 1,
+      "sort_order": 0
+    }
+  ],
+  "modifier_groups": [
+    {
+      "id": 1,
+      "name": "Temperatura",
+      "selection_type": "single",
+      "is_required": 1
+    },
+    {
+      "id": 2,
+      "name": "Salsas",
+      "selection_type": "multiple",
+      "is_required": 0
+    },
+    {
+      "id": 4,
+      "name": "Tortilla",
+      "selection_type": "single",
+      "is_required": 0
+    }
+  ],
+  "modifier_options": [
+    {
+      "id": 1,
+      "group_id": 1,
+      "name": "Poco cocido",
+      "price_adjustment": 0,
+      "is_active": 1
+    },
+    {
+      "id": 2,
+      "group_id": 1,
+      "name": "Medio cocido",
+      "price_adjustment": 0,
+      "is_active": 1
+    },
+    {
+      "id": 3,
+      "group_id": 1,
+      "name": "A punto",
+      "price_adjustment": 0,
+      "is_active": 1
+    },
+    {
+      "id": 4,
+      "group_id": 1,
+      "name": "Muy cocido",
+      "price_adjustment": 0,
+      "is_active": 1
+    },
+    {
+      "id": 5,
+      "group_id": 2,
+      "name": "Ajo Parmesano",
+      "price_adjustment": 0,
+      "is_active": 1
+    },
+    {
+      "id": 6,
+      "group_id": 2,
+      "name": "BBQ",
+      "price_adjustment": 0,
+      "is_active": 1
+    },
+    {
+      "id": 7,
+      "group_id": 2,
+      "name": "Buffalo",
+      "price_adjustment": 0,
+      "is_active": 1
+    },
+    {
+      "id": 9,
+      "group_id": 2,
+      "name": "Mango Habanero",
+      "price_adjustment": 0,
+      "is_active": 1
+    },
+    {
+      "id": 10,
+      "group_id": 2,
+      "name": "BBQ HOT ",
+      "price_adjustment": 0,
+      "is_active": 1
+    },
+    {
+      "id": 11,
+      "group_id": 2,
+      "name": "CHIPOTLE",
+      "price_adjustment": 0,
+      "is_active": 1
+    },
+    {
+      "id": 12,
+      "group_id": 2,
+      "name": "DIABLO",
+      "price_adjustment": 0,
+      "is_active": 1
+    },
+    {
+      "id": 13,
+      "group_id": 2,
+      "name": "parmesano",
+      "price_adjustment": 0,
+      "is_active": 1
+    },
+    {
+      "id": 14,
+      "group_id": 2,
+      "name": "philadelfia  jalapeño",
+      "price_adjustment": 0,
+      "is_active": 1
+    },
+    {
+      "id": 17,
+      "group_id": 4,
+      "name": "Harina ",
+      "price_adjustment": 0,
+      "is_active": 1
+    },
+    {
+      "id": 18,
+      "group_id": 4,
+      "name": "Maíz ",
+      "price_adjustment": 0,
+      "is_active": 1
+    }
+  ],
+  "product_modifier_groups": [
+    {
+      "product_id": 3,
+      "group_id": 2
+    },
+    {
+      "product_id": 4,
+      "group_id": 2
+    },
+    {
+      "product_id": 5,
+      "group_id": 1
+    },
+    {
+      "product_id": 46,
+      "group_id": 2
+    },
+    {
+      "product_id": 2,
+      "group_id": 2
+    },
+    {
+      "product_id": 67,
+      "group_id": 2
+    },
+    {
+      "product_id": 60,
+      "group_id": 2
+    },
+    {
+      "product_id": 9,
+      "group_id": 1
+    },
+    {
+      "product_id": 9,
+      "group_id": 2
+    },
+    {
+      "product_id": 18,
+      "group_id": 4
+    },
+    {
+      "product_id": 70,
+      "group_id": 4
+    }
+  ],
+  "tables": [
+    {
+      "id": 1,
+      "number": 1,
+      "name": "Afuera 1",
+      "capacity": 4,
+      "status": "available",
+      "active_order_id": null,
+      "updated_at": "2026-10-05 23:08:00"
+    },
+    {
+      "id": 2,
+      "number": 2,
+      "name": "Afuera 2",
+      "capacity": 4,
+      "status": "available",
+      "active_order_id": null,
+      "updated_at": "2026-10-03 04:27:24"
+    },
+    {
+      "id": 3,
+      "number": 3,
+      "name": "Mesa 1",
+      "capacity": 4,
+      "status": "available",
+      "active_order_id": null,
+      "updated_at": "2026-10-05 23:35:02"
+    },
+    {
+      "id": 4,
+      "number": 4,
+      "name": "Mesa 2",
+      "capacity": 4,
+      "status": "available",
+      "active_order_id": null,
+      "updated_at": "2026-10-06 03:20:30"
+    },
+    {
+      "id": 5,
+      "number": 5,
+      "name": "Mesa 3",
+      "capacity": 4,
+      "status": "available",
+      "active_order_id": null,
+      "updated_at": "2026-10-06 02:00:27"
+    },
+    {
+      "id": 6,
+      "number": 6,
+      "name": "Mesa 4",
+      "capacity": 4,
+      "status": "available",
+      "active_order_id": null,
+      "updated_at": "2026-10-05 23:40:24"
+    },
+    {
+      "id": 7,
+      "number": 7,
+      "name": "Mesa 5",
+      "capacity": 4,
+      "status": "available",
+      "active_order_id": null,
+      "updated_at": "2026-10-05 23:44:13"
+    },
+    {
+      "id": 8,
+      "number": 8,
+      "name": "Mesa 6",
+      "capacity": 4,
+      "status": "available",
+      "active_order_id": null,
+      "updated_at": "2026-10-03 04:27:24"
+    }
+  ],
+  "discounts": [
+    {
+      "id": 1,
+      "name": "Familia",
+      "percentage": 10,
+      "is_active": 1,
+      "created_at": "2026-10-03 04:27:24"
+    },
+    {
+      "id": 2,
+      "name": "Empleado",
+      "percentage": 20,
+      "is_active": 1,
+      "created_at": "2026-10-03 04:27:24"
+    }
+  ],
+  "settings": [
+    {
+      "key": "restaurant_name",
+      "value": "JJ's Restaurant"
+    },
+    {
+      "key": "address",
+      "value": "Av. Constituyentes local. 6 , plaza constituyentes "
+    },
+    {
+      "key": "phone",
+      "value": "7442670858"
+    },
+    {
+      "key": "tax_id",
+      "value": "XAXX010101000"
+    },
+    {
+      "key": "currency",
+      "value": "$"
+    },
+    {
+      "key": "tax_rate",
+      "value": "0"
+    },
+    {
+      "key": "ticket_footer",
+      "value": "¡Gracias por su preferencia! Vuelva pronto. 😃"
+    },
+    {
+      "key": "paper_width",
+      "value": "80mm"
+    },
+    {
+      "key": "printer_type",
+      "value": "mock"
+    },
+    {
+      "key": "printer_ip",
+      "value": "192.168.1.200"
+    },
+    {
+      "key": "auto_print_on_checkout",
+      "value": "1"
+    },
+    {
+      "key": "auto_print_kitchen_comanda",
+      "value": "1"
+    },
+    {
+      "key": "security_pin",
+      "value": "1234"
+    }
+  ],
+  "cash_shifts": [
+    {
+      "id": 1,
+      "cashier_name": "Cajero Principal",
+      "opened_at": "2026-10-03 04:27:24",
+      "closed_at": "2026-10-03 04:34:54",
+      "initial_amount": 0,
+      "final_amount": 0,
+      "expected_cash": 0,
+      "actual_cash": 0,
+      "difference": 0,
+      "total_sales": 110,
+      "total_cash_sales": 0,
+      "total_card_sales": 0,
+      "total_transfer_sales": 0,
+      "total_delivery_sales": 110,
+      "total_in_movements": 0,
+      "total_out_movements": 0,
+      "total_tips": 0,
+      "notes": "Turno inicial de apertura",
+      "status": "closed"
+    },
+    {
+      "id": 2,
+      "cashier_name": "Cajero Principal",
+      "opened_at": "2026-10-03 04:39:46",
+      "closed_at": "2026-10-03 05:08:11",
+      "initial_amount": 0,
+      "final_amount": 120,
+      "expected_cash": 120,
+      "actual_cash": 120,
+      "difference": 0,
+      "total_sales": 120,
+      "total_cash_sales": 120,
+      "total_card_sales": 0,
+      "total_transfer_sales": 0,
+      "total_delivery_sales": 0,
+      "total_in_movements": 0,
+      "total_out_movements": 0,
+      "total_tips": 0,
+      "notes": "",
+      "status": "closed"
+    },
+    {
+      "id": 3,
+      "cashier_name": "Cajero Principal",
+      "opened_at": "2026-10-03 06:00:43",
+      "closed_at": "2026-10-03 06:01:27",
+      "initial_amount": 0,
+      "final_amount": 60,
+      "expected_cash": 60,
+      "actual_cash": 60,
+      "difference": 0,
+      "total_sales": 60,
+      "total_cash_sales": 60,
+      "total_card_sales": 0,
+      "total_transfer_sales": 0,
+      "total_delivery_sales": 0,
+      "total_in_movements": 0,
+      "total_out_movements": 0,
+      "total_tips": 0,
+      "notes": "",
+      "status": "closed"
+    },
+    {
+      "id": 4,
+      "cashier_name": "Tania ",
+      "opened_at": "2026-10-03 20:22:56",
+      "closed_at": "2026-10-03 20:23:48",
+      "initial_amount": 0,
+      "final_amount": 0,
+      "expected_cash": 0,
+      "actual_cash": 0,
+      "difference": 0,
+      "total_sales": 240,
+      "total_cash_sales": 0,
+      "total_card_sales": 0,
+      "total_transfer_sales": 240,
+      "total_delivery_sales": 0,
+      "total_in_movements": 0,
+      "total_out_movements": 0,
+      "total_tips": 0,
+      "notes": "",
+      "status": "closed"
+    },
+    {
+      "id": 5,
+      "cashier_name": "Tania ",
+      "opened_at": "2026-10-03 20:41:42",
+      "closed_at": "2026-10-03 20:42:18",
+      "initial_amount": 0,
+      "final_amount": 0,
+      "expected_cash": 0,
+      "actual_cash": 0,
+      "difference": 0,
+      "total_sales": 120,
+      "total_cash_sales": 0,
+      "total_card_sales": 0,
+      "total_transfer_sales": 0,
+      "total_delivery_sales": 120,
+      "total_in_movements": 0,
+      "total_out_movements": 0,
+      "total_tips": 0,
+      "notes": "",
+      "status": "closed"
+    },
+    {
+      "id": 6,
+      "cashier_name": "Tania",
+      "opened_at": "2026-10-03 20:42:58",
+      "closed_at": "2026-10-04 04:13:46",
+      "initial_amount": 0,
+      "final_amount": 2670,
+      "expected_cash": 2670,
+      "actual_cash": 2670,
+      "difference": 0,
+      "total_sales": 5380,
+      "total_cash_sales": 2670,
+      "total_card_sales": 1950,
+      "total_transfer_sales": 760,
+      "total_delivery_sales": 0,
+      "total_in_movements": 0,
+      "total_out_movements": 0,
+      "total_tips": 0,
+      "notes": "",
+      "status": "closed"
+    },
+    {
+      "id": 7,
+      "cashier_name": "Diana",
+      "opened_at": "2026-10-04 19:51:44",
+      "closed_at": "2026-10-05 04:08:39",
+      "initial_amount": 0,
+      "final_amount": 3080,
+      "expected_cash": 3080,
+      "actual_cash": 3080,
+      "difference": 0,
+      "total_sales": 4135,
+      "total_cash_sales": 3080,
+      "total_card_sales": 380,
+      "total_transfer_sales": 175,
+      "total_delivery_sales": 500,
+      "total_in_movements": 0,
+      "total_out_movements": 0,
+      "total_tips": 0,
+      "notes": "",
+      "status": "closed"
+    },
+    {
+      "id": 8,
+      "cashier_name": "Cajero Principal",
+      "opened_at": "2026-10-05 04:12:22",
+      "closed_at": "2026-10-05 04:12:49",
+      "initial_amount": 0,
+      "final_amount": 475,
+      "expected_cash": 475,
+      "actual_cash": 475,
+      "difference": 0,
+      "total_sales": 475,
+      "total_cash_sales": 475,
+      "total_card_sales": 0,
+      "total_transfer_sales": 0,
+      "total_delivery_sales": 0,
+      "total_in_movements": 0,
+      "total_out_movements": 0,
+      "total_tips": 0,
+      "notes": "",
+      "status": "closed"
+    },
+    {
+      "id": 9,
+      "cashier_name": "PRUEBA",
+      "opened_at": "2026-10-05 04:20:47",
+      "closed_at": "2026-10-05 06:15:14",
+      "initial_amount": 0,
+      "final_amount": 0,
+      "expected_cash": 0,
+      "actual_cash": 0,
+      "difference": 0,
+      "total_sales": -34,
+      "total_cash_sales": -34,
+      "total_card_sales": 0,
+      "total_transfer_sales": 0,
+      "total_delivery_sales": 0,
+      "total_in_movements": 34,
+      "total_out_movements": 0,
+      "total_tips": -34.7,
+      "notes": "",
+      "status": "closed"
+    },
+    {
+      "id": 10,
+      "cashier_name": "Diana",
+      "opened_at": "2026-10-05 20:11:36",
+      "closed_at": "2026-10-06 03:50:19",
+      "initial_amount": 0,
+      "final_amount": 890,
+      "expected_cash": 890,
+      "actual_cash": 890,
+      "difference": 0,
+      "total_sales": 1270,
+      "total_cash_sales": 890,
+      "total_card_sales": 380,
+      "total_transfer_sales": 0,
+      "total_delivery_sales": 0,
+      "total_in_movements": 0,
+      "total_out_movements": 0,
+      "total_tips": 0,
+      "notes": "",
+      "status": "closed"
+    },
+    {
+      "id": 11,
+      "cashier_name": "Tania ",
+      "opened_at": "2026-10-06 20:16:47",
+      "closed_at": null,
+      "initial_amount": 0,
+      "final_amount": null,
+      "expected_cash": null,
+      "actual_cash": null,
+      "difference": null,
+      "total_sales": 1628,
+      "total_cash_sales": 1458,
+      "total_card_sales": 0,
+      "total_transfer_sales": 170,
+      "total_delivery_sales": 0,
+      "total_in_movements": 0,
+      "total_out_movements": 0,
+      "total_tips": 0,
+      "notes": "",
+      "status": "open"
+    }
+  ],
+  "cash_movements": [
+    {
+      "id": 1,
+      "shift_id": 9,
+      "type": "expense",
+      "amount": 475,
+      "reason": "Reembolso de orden #17",
+      "created_at": "2026-10-05 05:05:23"
+    },
+    {
+      "id": 2,
+      "shift_id": 9,
+      "type": "expense",
+      "amount": 860,
+      "reason": "Reembolso de orden #16",
+      "created_at": "2026-10-05 05:05:58"
+    },
+    {
+      "id": 3,
+      "shift_id": 9,
+      "type": "expense",
+      "amount": 185,
+      "reason": "Reembolso de orden #14",
+      "created_at": "2026-10-05 05:27:22"
+    },
+    {
+      "id": 4,
+      "shift_id": 9,
+      "type": "expense",
+      "amount": 45,
+      "reason": "Reembolso de orden #3",
+      "created_at": "2026-10-05 05:27:59"
+    },
+    {
+      "id": 5,
+      "shift_id": 9,
+      "type": "expense",
+      "amount": 381.7,
+      "reason": "Reembolso de orden #19",
+      "created_at": "2026-10-05 05:28:10"
+    },
+    {
+      "id": 6,
+      "shift_id": 9,
+      "type": "in",
+      "amount": 34,
+      "reason": "ajuste",
+      "created_at": "2026-10-05 06:15:03"
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "order_number": 1,
+      "table_id": null,
+      "table_name": null,
+      "type": "delivery",
+      "customer_name": "Didi",
+      "status": "paid",
+      "shift_id": 1,
+      "subtotal": 110,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "discount_amount": 0,
+      "tip_amount": 0,
+      "total": 110,
+      "payment_method": "app",
+      "notes": "",
+      "created_at": "2026-10-03 04:30:06",
+      "closed_at": "2026-10-03 04:30:35"
+    },
+    {
+      "id": 2,
+      "order_number": 2,
+      "table_id": null,
+      "table_name": null,
+      "type": "take_out",
+      "customer_name": "",
+      "status": "paid",
+      "shift_id": 2,
+      "subtotal": 120,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "discount_amount": 0,
+      "tip_amount": 0,
+      "total": 120,
+      "payment_method": "cash",
+      "notes": "",
+      "created_at": "2026-10-03 04:40:11",
+      "closed_at": "2026-10-03 05:07:49"
+    },
+    {
+      "id": 3,
+      "order_number": 3,
+      "table_id": null,
+      "table_name": null,
+      "type": "take_out",
+      "customer_name": "",
+      "status": "paid",
+      "shift_id": 3,
+      "subtotal": 60,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "discount_amount": 0,
+      "tip_amount": 0,
+      "total": 60,
+      "payment_method": "cash",
+      "notes": "",
+      "created_at": "2026-10-03 05:20:42",
+      "closed_at": "2026-10-03 06:00:47"
+    },
+    {
+      "id": 4,
+      "order_number": 1,
+      "table_id": null,
+      "table_name": null,
+      "type": "delivery",
+      "customer_name": "Didi",
+      "status": "paid",
+      "shift_id": 5,
+      "subtotal": 120,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "discount_amount": 0,
+      "tip_amount": 0,
+      "total": 120,
+      "payment_method": "app",
+      "notes": "",
+      "created_at": "2026-10-03 20:19:46",
+      "closed_at": "2026-10-03 20:42:06"
+    },
+    {
+      "id": 5,
+      "order_number": 2,
+      "table_id": null,
+      "table_name": null,
+      "type": "take_out",
+      "customer_name": "",
+      "status": "paid",
+      "shift_id": 4,
+      "subtotal": 240,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "discount_amount": 0,
+      "tip_amount": 0,
+      "total": 240,
+      "payment_method": "transfer",
+      "notes": "",
+      "created_at": "2026-10-03 20:21:08",
+      "closed_at": "2026-10-03 20:23:16"
+    },
+    {
+      "id": 6,
+      "order_number": 3,
+      "table_id": null,
+      "table_name": null,
+      "type": "take_out",
+      "customer_name": "",
+      "status": "paid",
+      "shift_id": 6,
+      "subtotal": 310,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "discount_amount": 0,
+      "tip_amount": 0,
+      "total": 310,
+      "payment_method": "card",
+      "notes": "",
+      "created_at": "2026-10-03 21:12:03",
+      "closed_at": "2026-10-03 21:19:35"
+    },
+    {
+      "id": 7,
+      "order_number": 4,
+      "table_id": null,
+      "table_name": null,
+      "type": "take_out",
+      "customer_name": "",
+      "status": "paid",
+      "shift_id": 6,
+      "subtotal": 120,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "discount_amount": 0,
+      "tip_amount": 0,
+      "total": 120,
+      "payment_method": "cash",
+      "notes": "",
+      "created_at": "2026-10-03 21:16:52",
+      "closed_at": "2026-10-03 22:07:48"
+    },
+    {
+      "id": 8,
+      "order_number": 5,
+      "table_id": null,
+      "table_name": null,
+      "type": "take_out",
+      "customer_name": "",
+      "status": "paid",
+      "shift_id": 6,
+      "subtotal": 240,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "discount_amount": 0,
+      "tip_amount": 0,
+      "total": 240,
+      "payment_method": "card",
+      "notes": "",
+      "created_at": "2026-10-03 21:17:28",
+      "closed_at": "2026-10-03 21:44:47"
+    },
+    {
+      "id": 9,
+      "order_number": 6,
+      "table_id": null,
+      "table_name": null,
+      "type": "take_out",
+      "customer_name": "",
+      "status": "paid",
+      "shift_id": 6,
+      "subtotal": 680,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "discount_amount": 0,
+      "tip_amount": 0,
+      "total": 680,
+      "payment_method": "card",
+      "notes": "",
+      "created_at": "2026-10-03 22:38:56",
+      "closed_at": "2026-10-03 22:40:23"
+    },
+    {
+      "id": 10,
+      "order_number": 7,
+      "table_id": null,
+      "table_name": null,
+      "type": "take_out",
+      "customer_name": "",
+      "status": "paid",
+      "shift_id": 6,
+      "subtotal": 220,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "discount_amount": 0,
+      "tip_amount": 0,
+      "total": 220,
+      "payment_method": "cash",
+      "notes": "",
+      "created_at": "2026-10-03 23:01:40",
+      "closed_at": "2026-10-03 23:57:17"
+    },
+    {
+      "id": 11,
+      "order_number": 8,
+      "table_id": null,
+      "table_name": null,
+      "type": "take_out",
+      "customer_name": "",
+      "status": "paid",
+      "shift_id": 6,
+      "subtotal": 380,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "discount_amount": 0,
+      "tip_amount": 0,
+      "total": 380,
+      "payment_method": "cash",
+      "notes": "",
+      "created_at": "2026-10-04 00:22:44",
+      "closed_at": "2026-10-04 02:45:41"
+    },
+    {
+      "id": 12,
+      "order_number": 9,
+      "table_id": null,
+      "table_name": null,
+      "type": "take_out",
+      "customer_name": "",
+      "status": "paid",
+      "shift_id": 6,
+      "subtotal": 440,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "discount_amount": 0,
+      "tip_amount": 0,
+      "total": 440,
+      "payment_method": "cash",
+      "notes": "",
+      "created_at": "2026-10-04 00:53:46",
+      "closed_at": "2026-10-04 01:37:28"
+    },
+    {
+      "id": 13,
+      "order_number": 10,
+      "table_id": null,
+      "table_name": null,
+      "type": "take_out",
+      "customer_name": "",
+      "status": "paid",
+      "shift_id": 6,
+      "subtotal": 320,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "discount_amount": 0,
+      "tip_amount": 0,
+      "total": 320,
+      "payment_method": "transfer",
+      "notes": "",
+      "created_at": "2026-10-04 00:58:20",
+      "closed_at": "2026-10-04 01:37:00"
+    },
+    {
+      "id": 14,
+      "order_number": 11,
+      "table_id": null,
+      "table_name": null,
+      "type": "take_out",
+      "customer_name": "",
+      "status": "paid",
+      "shift_id": 6,
+      "subtotal": 160,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "discount_amount": 0,
+      "tip_amount": 0,
+      "total": 160,
+      "payment_method": "cash",
+      "notes": "",
+      "created_at": "2026-10-04 00:59:05",
+      "closed_at": "2026-10-04 01:01:29"
+    },
+    {
+      "id": 15,
+      "order_number": 12,
+      "table_id": null,
+      "table_name": null,
+      "type": "take_out",
+      "customer_name": "",
+      "status": "paid",
+      "shift_id": 6,
+      "subtotal": 250,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "discount_amount": 0,
+      "tip_amount": 0,
+      "total": 250,
+      "payment_method": "cash",
+      "notes": "",
+      "created_at": "2026-10-04 01:08:17",
+      "closed_at": "2026-10-04 02:45:32"
+    },
+    {
+      "id": 16,
+      "order_number": 13,
+      "table_id": null,
+      "table_name": null,
+      "type": "take_out",
+      "customer_name": "",
+      "status": "paid",
+      "shift_id": 6,
+      "subtotal": 120,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "discount_amount": 0,
+      "tip_amount": 0,
+      "total": 120,
+      "payment_method": "cash",
+      "notes": "",
+      "created_at": "2026-10-04 01:13:49",
+      "closed_at": "2026-10-04 02:42:40"
+    },
+    {
+      "id": 17,
+      "order_number": 14,
+      "table_id": null,
+      "table_name": null,
+      "type": "take_out",
+      "customer_name": "",
+      "status": "paid",
+      "shift_id": 6,
+      "subtotal": 720,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "discount_amount": 0,
+      "tip_amount": 0,
+      "total": 720,
+      "payment_method": "card",
+      "notes": "",
+      "created_at": "2026-10-04 02:11:10",
+      "closed_at": "2026-10-04 02:11:26"
+    },
+    {
+      "id": 18,
+      "order_number": 15,
+      "table_id": null,
+      "table_name": null,
+      "type": "take_out",
+      "customer_name": "",
+      "status": "paid",
+      "shift_id": 6,
+      "subtotal": 980,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "discount_amount": 0,
+      "tip_amount": 0,
+      "total": 980,
+      "payment_method": "cash",
+      "notes": "",
+      "created_at": "2026-10-04 02:49:29",
+      "closed_at": "2026-10-04 03:49:56"
+    },
+    {
+      "id": 19,
+      "order_number": 16,
+      "table_id": null,
+      "table_name": null,
+      "type": "take_out",
+      "customer_name": "",
+      "status": "paid",
+      "shift_id": 6,
+      "subtotal": 440,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "discount_amount": 0,
+      "tip_amount": 0,
+      "total": 440,
+      "payment_method": "transfer",
+      "notes": "",
+      "created_at": "2026-10-04 03:26:53",
+      "closed_at": "2026-10-04 03:43:25"
+    },
+    {
+      "id": 20,
+      "order_number": 1,
+      "table_id": null,
+      "table_name": null,
+      "type": "take_out",
+      "customer_name": "",
+      "status": "paid",
+      "shift_id": 7,
+      "subtotal": 200,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "discount_amount": 0,
+      "tip_amount": 0,
+      "total": 200,
+      "payment_method": "cash",
+      "notes": "",
+      "created_at": "2026-10-04 20:54:04",
+      "closed_at": "2026-10-04 22:40:14"
+    },
+    {
+      "id": 21,
+      "order_number": 2,
+      "table_id": 5,
+      "table_name": "Mesa 3",
+      "type": "dine_in",
+      "customer_name": "",
+      "status": "paid",
+      "shift_id": 7,
+      "subtotal": 380,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "discount_amount": 0,
+      "tip_amount": 0,
+      "total": 380,
+      "payment_method": "cash",
+      "notes": "",
+      "created_at": "2026-10-04 21:40:33",
+      "closed_at": "2026-10-04 22:39:36"
+    },
+    {
+      "id": 22,
+      "order_number": 3,
+      "table_id": 5,
+      "table_name": "Mesa 3",
+      "type": "dine_in",
+      "customer_name": "",
+      "status": "refunded",
+      "shift_id": 8,
+      "subtotal": 45,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "discount_amount": 0,
+      "tip_amount": 0,
+      "total": 45,
+      "payment_method": "cash",
+      "notes": "",
+      "created_at": "2026-10-04 22:00:39",
+      "closed_at": "2026-10-05 04:12:31"
+    },
+    {
+      "id": 23,
+      "order_number": 4,
+      "table_id": null,
+      "table_name": null,
+      "type": "take_out",
+      "customer_name": "",
+      "status": "paid",
+      "shift_id": 7,
+      "subtotal": 380,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "discount_amount": 0,
+      "tip_amount": 0,
+      "total": 380,
+      "payment_method": "card",
+      "notes": "",
+      "created_at": "2026-10-04 22:34:17",
+      "closed_at": "2026-10-04 23:55:14"
+    },
+    {
+      "id": 24,
+      "order_number": 5,
+      "table_id": 7,
+      "table_name": "Mesa 5",
+      "type": "dine_in",
+      "customer_name": "",
+      "status": "paid",
+      "shift_id": 8,
+      "subtotal": 430,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "discount_amount": 0,
+      "tip_amount": 0,
+      "total": 430,
+      "payment_method": "cash",
+      "notes": "",
+      "created_at": "2026-10-05 00:04:49",
+      "closed_at": "2026-10-05 04:12:26"
+    },
+    {
+      "id": 25,
+      "order_number": 6,
+      "table_id": null,
+      "table_name": null,
+      "type": "take_out",
+      "customer_name": "",
+      "status": "paid",
+      "shift_id": 7,
+      "subtotal": 370,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "discount_amount": 0,
+      "tip_amount": 0,
+      "total": 370,
+      "payment_method": "cash",
+      "notes": "",
+      "created_at": "2026-10-05 00:37:37",
+      "closed_at": "2026-10-05 01:24:02"
+    },
+    {
+      "id": 26,
+      "order_number": 7,
+      "table_id": 7,
+      "table_name": "Mesa 5",
+      "type": "dine_in",
+      "customer_name": "",
+      "status": "paid",
+      "shift_id": 7,
+      "subtotal": 465,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "discount_amount": 0,
+      "tip_amount": 0,
+      "total": 465,
+      "payment_method": "cash",
+      "notes": "",
+      "created_at": "2026-10-05 00:47:25",
+      "closed_at": "2026-10-05 00:50:19"
+    },
+    {
+      "id": 27,
+      "order_number": 8,
+      "table_id": null,
+      "table_name": null,
+      "type": "delivery",
+      "customer_name": "Didi",
+      "status": "paid",
+      "shift_id": 7,
+      "subtotal": 500,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "discount_amount": 0,
+      "tip_amount": 0,
+      "total": 500,
+      "payment_method": "app",
+      "notes": "",
+      "created_at": "2026-10-05 01:23:15",
+      "closed_at": "2026-10-05 01:43:58"
+    },
+    {
+      "id": 28,
+      "order_number": 9,
+      "table_id": null,
+      "table_name": null,
+      "type": "take_out",
+      "customer_name": "",
+      "status": "paid",
+      "shift_id": 7,
+      "subtotal": 160,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "discount_amount": 0,
+      "tip_amount": 0,
+      "total": 160,
+      "payment_method": "cash",
+      "notes": "",
+      "created_at": "2026-10-05 02:11:59",
+      "closed_at": "2026-10-05 02:27:19"
+    },
+    {
+      "id": 29,
+      "order_number": 10,
+      "table_id": 5,
+      "table_name": "Mesa 3",
+      "type": "dine_in",
+      "customer_name": "",
+      "status": "paid",
+      "shift_id": 7,
+      "subtotal": 880,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "discount_amount": 0,
+      "tip_amount": 0,
+      "total": 880,
+      "payment_method": "cash",
+      "notes": "",
+      "created_at": "2026-10-05 02:15:07",
+      "closed_at": "2026-10-05 03:20:01"
+    },
+    {
+      "id": 30,
+      "order_number": 11,
+      "table_id": null,
+      "table_name": null,
+      "type": "take_out",
+      "customer_name": "",
+      "status": "paid",
+      "shift_id": 7,
+      "subtotal": 220,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "discount_amount": 0,
+      "tip_amount": 0,
+      "total": 220,
+      "payment_method": "cash",
+      "notes": "",
+      "created_at": "2026-10-05 02:22:19",
+      "closed_at": "2026-10-05 02:45:13"
+    },
+    {
+      "id": 31,
+      "order_number": 12,
+      "table_id": null,
+      "table_name": null,
+      "type": "take_out",
+      "customer_name": "",
+      "status": "paid",
+      "shift_id": 7,
+      "subtotal": 220,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "discount_amount": 0,
+      "tip_amount": 0,
+      "total": 220,
+      "payment_method": "cash",
+      "notes": "",
+      "created_at": "2026-10-05 02:51:04",
+      "closed_at": "2026-10-05 03:43:20"
+    },
+    {
+      "id": 32,
+      "order_number": 13,
+      "table_id": null,
+      "table_name": null,
+      "type": "take_out",
+      "customer_name": "",
+      "status": "paid",
+      "shift_id": 7,
+      "subtotal": 175,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "discount_amount": 0,
+      "tip_amount": 0,
+      "total": 175,
+      "payment_method": "transfer",
+      "notes": "",
+      "created_at": "2026-10-05 03:05:29",
+      "closed_at": "2026-10-05 03:57:33"
+    },
+    {
+      "id": 33,
+      "order_number": 14,
+      "table_id": null,
+      "table_name": null,
+      "type": "take_out",
+      "customer_name": "IMSS ",
+      "status": "refunded",
+      "shift_id": 7,
+      "subtotal": 185,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "discount_amount": 0,
+      "tip_amount": 0,
+      "total": 185,
+      "payment_method": "cash",
+      "notes": "",
+      "created_at": "2026-10-05 03:09:16",
+      "closed_at": "2026-10-05 03:57:41"
+    },
+    {
+      "id": 35,
+      "order_number": 16,
+      "table_id": null,
+      "table_name": null,
+      "type": "delivery",
+      "customer_name": "Rappi",
+      "status": "refunded",
+      "shift_id": 9,
+      "subtotal": 860,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "discount_amount": 0,
+      "tip_amount": 0,
+      "total": 860,
+      "payment_method": "app",
+      "notes": "",
+      "created_at": "2026-10-05 04:21:58",
+      "closed_at": "2026-10-05 04:24:11"
+    },
+    {
+      "id": 36,
+      "order_number": 17,
+      "table_id": null,
+      "table_name": null,
+      "type": "take_out",
+      "customer_name": "Juan Penas",
+      "status": "refunded",
+      "shift_id": 9,
+      "subtotal": 475,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "discount_amount": 0,
+      "tip_amount": 0,
+      "total": 475,
+      "payment_method": "cash",
+      "notes": "",
+      "created_at": "2026-10-05 04:25:30",
+      "closed_at": "2026-10-05 04:26:11"
+    },
+    {
+      "id": 38,
+      "order_number": 19,
+      "table_id": 3,
+      "table_name": "Mesa 1",
+      "type": "dine_in",
+      "customer_name": "",
+      "status": "refunded",
+      "shift_id": 9,
+      "subtotal": 347,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "discount_amount": 0,
+      "tip_amount": 34.7,
+      "total": 381.7,
+      "payment_method": "cash",
+      "notes": "",
+      "created_at": "2026-10-05 05:08:15",
+      "closed_at": "2026-10-05 05:18:31"
+    },
+    {
+      "id": 41,
+      "order_number": 20,
+      "table_id": null,
+      "table_name": null,
+      "type": "pickup",
+      "customer_name": "",
+      "status": "paid",
+      "shift_id": 9,
+      "subtotal": 196,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "discount_amount": 0,
+      "tip_amount": 0,
+      "total": 196,
+      "payment_method": "cash",
+      "notes": "",
+      "created_at": "2026-10-05 05:34:51",
+      "closed_at": "2026-10-05 05:37:53"
+    },
+    {
+      "id": 50,
+      "order_number": 1,
+      "table_id": null,
+      "table_name": null,
+      "type": "take_out",
+      "customer_name": "",
+      "status": "paid",
+      "shift_id": 10,
+      "subtotal": 150,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "discount_amount": 0,
+      "tip_amount": 0,
+      "total": 150,
+      "payment_method": "cash",
+      "notes": "",
+      "created_at": "2026-10-05 21:37:38",
+      "closed_at": "2026-10-05 21:57:48"
+    },
+    {
+      "id": 51,
+      "order_number": 2,
+      "table_id": null,
+      "table_name": null,
+      "type": "dine_in",
+      "customer_name": "",
+      "status": "paid",
+      "shift_id": 10,
+      "subtotal": 45,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "discount_amount": 0,
+      "tip_amount": 0,
+      "total": 45,
+      "payment_method": "cash",
+      "notes": "",
+      "created_at": "2026-10-05 22:10:29",
+      "closed_at": "2026-10-05 22:10:32"
+    },
+    {
+      "id": 52,
+      "order_number": 3,
+      "table_id": 7,
+      "table_name": "Mesa 5",
+      "type": "dine_in",
+      "customer_name": "",
+      "status": "paid",
+      "shift_id": 10,
+      "subtotal": 315,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "discount_amount": 0,
+      "tip_amount": 0,
+      "total": 315,
+      "payment_method": "cash",
+      "notes": "",
+      "created_at": "2026-10-05 22:16:11",
+      "closed_at": "2026-10-05 23:04:46"
+    },
+    {
+      "id": 59,
+      "order_number": 4,
+      "table_id": 5,
+      "table_name": "Mesa 3",
+      "type": "dine_in",
+      "customer_name": "",
+      "status": "paid",
+      "shift_id": 10,
+      "subtotal": 380,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "discount_amount": 0,
+      "tip_amount": 0,
+      "total": 380,
+      "payment_method": "cash",
+      "notes": "",
+      "created_at": "2026-10-06 01:56:19",
+      "closed_at": "2026-10-06 02:00:27"
+    },
+    {
+      "id": 61,
+      "order_number": 5,
+      "table_id": null,
+      "table_name": null,
+      "type": "pickup",
+      "customer_name": "Recolección",
+      "status": "paid",
+      "shift_id": 10,
+      "subtotal": 380,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "discount_amount": 0,
+      "tip_amount": 0,
+      "total": 380,
+      "payment_method": "card",
+      "notes": "",
+      "created_at": "2026-10-06 03:15:28",
+      "closed_at": "2026-10-06 03:18:27"
+    },
+    {
+      "id": 63,
+      "order_number": 1,
+      "table_id": null,
+      "table_name": null,
+      "type": "pickup",
+      "customer_name": "Recolección",
+      "status": "paid",
+      "shift_id": 11,
+      "subtotal": 170,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "discount_amount": 0,
+      "tip_amount": 0,
+      "total": 170,
+      "payment_method": "cash",
+      "notes": "",
+      "created_at": "2026-10-06 21:23:07",
+      "closed_at": "2026-10-06 21:32:08"
+    },
+    {
+      "id": 64,
+      "order_number": 2,
+      "table_id": null,
+      "table_name": null,
+      "type": "pickup",
+      "customer_name": "Recolección",
+      "status": "paid",
+      "shift_id": 11,
+      "subtotal": 150,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "discount_amount": 0,
+      "tip_amount": 0,
+      "total": 150,
+      "payment_method": "cash",
+      "notes": "",
+      "created_at": "2026-10-06 21:35:38",
+      "closed_at": "2026-10-06 21:35:52"
+    },
+    {
+      "id": 65,
+      "order_number": 3,
+      "table_id": null,
+      "table_name": null,
+      "type": "take_out",
+      "customer_name": "",
+      "status": "paid",
+      "shift_id": 11,
+      "subtotal": 220,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "discount_amount": 22,
+      "tip_amount": 0,
+      "total": 198,
+      "payment_method": "cash",
+      "notes": "",
+      "created_at": "2026-10-06 22:31:20",
+      "closed_at": "2026-10-06 22:32:37"
+    },
+    {
+      "id": 66,
+      "order_number": 4,
+      "table_id": null,
+      "table_name": null,
+      "type": "take_out",
+      "customer_name": "",
+      "status": "paid",
+      "shift_id": 11,
+      "subtotal": 330,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "discount_amount": 0,
+      "tip_amount": 0,
+      "total": 330,
+      "payment_method": "cash",
+      "notes": "",
+      "created_at": "2026-10-06 23:08:44",
+      "closed_at": "2026-10-07 00:03:26"
+    },
+    {
+      "id": 67,
+      "order_number": 5,
+      "table_id": null,
+      "table_name": null,
+      "type": "take_out",
+      "customer_name": "",
+      "status": "paid",
+      "shift_id": 11,
+      "subtotal": 150,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "discount_amount": 0,
+      "tip_amount": 0,
+      "total": 150,
+      "payment_method": "cash",
+      "notes": "",
+      "created_at": "2026-10-06 23:18:48",
+      "closed_at": "2026-10-06 23:18:59"
+    },
+    {
+      "id": 68,
+      "order_number": 6,
+      "table_id": null,
+      "table_name": null,
+      "type": "take_out",
+      "customer_name": "",
+      "status": "paid",
+      "shift_id": 11,
+      "subtotal": 460,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "discount_amount": 0,
+      "tip_amount": 0,
+      "total": 460,
+      "payment_method": "cash",
+      "notes": "",
+      "created_at": "2026-10-06 23:28:20",
+      "closed_at": "2026-10-07 00:22:06"
+    },
+    {
+      "id": 69,
+      "order_number": 7,
+      "table_id": null,
+      "table_name": null,
+      "type": "take_out",
+      "customer_name": "",
+      "status": "paid",
+      "shift_id": 11,
+      "subtotal": 170,
+      "tax_rate": 0,
+      "tax_amount": 0,
+      "discount_amount": 0,
+      "tip_amount": 0,
+      "total": 170,
+      "payment_method": "transfer",
+      "notes": "",
+      "created_at": "2026-10-06 23:44:17",
+      "closed_at": "2026-10-07 00:03:41"
+    }
+  ],
+  "order_items": [
+    {
+      "id": 1,
+      "order_id": 1,
+      "product_id": 2,
+      "product_name": "Dedos de Queso",
+      "unit_price": 110,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-03 04:30:06"
+    },
+    {
+      "id": 2,
+      "order_id": 2,
+      "product_id": 4,
+      "product_name": "Boneless 5 pz",
+      "unit_price": 120,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-03 04:40:11"
+    },
+    {
+      "id": 3,
+      "order_id": 3,
+      "product_id": 16,
+      "product_name": "Taco",
+      "unit_price": 60,
+      "quantity": 1,
+      "notes": "Bisteck ",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-03 05:20:42"
+    },
+    {
+      "id": 4,
+      "order_id": 4,
+      "product_id": 4,
+      "product_name": "Boneless 5 pz",
+      "unit_price": 120,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-03 20:19:46"
+    },
+    {
+      "id": 5,
+      "order_id": 5,
+      "product_id": 41,
+      "product_name": "vainilla",
+      "unit_price": 80,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-03 20:21:08"
+    },
+    {
+      "id": 6,
+      "order_id": 5,
+      "product_id": 11,
+      "product_name": "La champi",
+      "unit_price": 160,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-03 20:21:08"
+    },
+    {
+      "id": 7,
+      "order_id": 6,
+      "product_id": 13,
+      "product_name": "Hawai",
+      "unit_price": 150,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-03 21:12:03"
+    },
+    {
+      "id": 8,
+      "order_id": 6,
+      "product_id": 11,
+      "product_name": "La champi",
+      "unit_price": 160,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-03 21:12:03"
+    },
+    {
+      "id": 9,
+      "order_id": 7,
+      "product_id": 60,
+      "product_name": "Alitas",
+      "unit_price": 120,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-03 21:16:52"
+    },
+    {
+      "id": 10,
+      "order_id": 8,
+      "product_id": 12,
+      "product_name": "Tapia burguer ",
+      "unit_price": 160,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-03 21:17:28"
+    },
+    {
+      "id": 11,
+      "order_id": 8,
+      "product_id": 25,
+      "product_name": "Papa a la francesa ",
+      "unit_price": 80,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-03 21:17:28"
+    },
+    {
+      "id": 12,
+      "order_id": 9,
+      "product_id": 46,
+      "product_name": "Promo alitas",
+      "unit_price": 380,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-03 22:38:56"
+    },
+    {
+      "id": 13,
+      "order_id": 9,
+      "product_id": 7,
+      "product_name": "Mega tapia ",
+      "unit_price": 190,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-03 22:38:56"
+    },
+    {
+      "id": 14,
+      "order_id": 9,
+      "product_id": 2,
+      "product_name": "Dedos de Queso",
+      "unit_price": 110,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-03 22:38:56"
+    },
+    {
+      "id": 15,
+      "order_id": 10,
+      "product_id": 3,
+      "product_name": "Alitas 10 pz",
+      "unit_price": 220,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-03 23:01:40"
+    },
+    {
+      "id": 16,
+      "order_id": 11,
+      "product_id": 46,
+      "product_name": "Promo alitas",
+      "unit_price": 380,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-04 00:22:44"
+    },
+    {
+      "id": 23,
+      "order_id": 14,
+      "product_id": 10,
+      "product_name": "Salchi burguer ",
+      "unit_price": 160,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 0,
+      "status": "pending",
+      "created_at": "2026-10-04 01:01:26"
+    },
+    {
+      "id": 30,
+      "order_id": 15,
+      "product_id": 24,
+      "product_name": "Papa al horno con carné ",
+      "unit_price": 120,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-04 01:12:25"
+    },
+    {
+      "id": 31,
+      "order_id": 15,
+      "product_id": 20,
+      "product_name": "Tocino dog",
+      "unit_price": 130,
+      "quantity": 1,
+      "notes": "Uno sin tocino ",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-04 01:12:25"
+    },
+    {
+      "id": 32,
+      "order_id": 16,
+      "product_id": 60,
+      "product_name": "Alitas",
+      "unit_price": 120,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-04 01:13:49"
+    },
+    {
+      "id": 36,
+      "order_id": 13,
+      "product_id": 1,
+      "product_name": "Papas Gajo",
+      "unit_price": 90,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-04 01:36:56"
+    },
+    {
+      "id": 37,
+      "order_id": 13,
+      "product_id": 67,
+      "product_name": "Boneless ",
+      "unit_price": 220,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-04 01:36:56"
+    },
+    {
+      "id": 38,
+      "order_id": 13,
+      "product_id": 31,
+      "product_name": "apio y zanahoria ",
+      "unit_price": 10,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 0,
+      "status": "pending",
+      "created_at": "2026-10-04 01:36:56"
+    },
+    {
+      "id": 39,
+      "order_id": 12,
+      "product_id": 3,
+      "product_name": "Alitas 10 pz",
+      "unit_price": 220,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-04 01:37:25"
+    },
+    {
+      "id": 40,
+      "order_id": 12,
+      "product_id": 3,
+      "product_name": "Alitas 10 pz",
+      "unit_price": 220,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-04 01:37:25"
+    },
+    {
+      "id": 41,
+      "order_id": 17,
+      "product_id": 17,
+      "product_name": "Burritos ",
+      "unit_price": 130,
+      "quantity": 2,
+      "notes": "",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-04 02:11:10"
+    },
+    {
+      "id": 42,
+      "order_id": 17,
+      "product_id": 5,
+      "product_name": "Hamburguesa Clásica",
+      "unit_price": 150,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-04 02:11:10"
+    },
+    {
+      "id": 43,
+      "order_id": 17,
+      "product_id": 10,
+      "product_name": "Salchi burguer ",
+      "unit_price": 160,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-04 02:11:10"
+    },
+    {
+      "id": 44,
+      "order_id": 17,
+      "product_id": 8,
+      "product_name": "Kruji burguer 🍔",
+      "unit_price": 150,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-04 02:11:10"
+    },
+    {
+      "id": 56,
+      "order_id": 18,
+      "product_id": 60,
+      "product_name": "Alitas",
+      "unit_price": 120,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-04 03:22:33"
+    },
+    {
+      "id": 57,
+      "order_id": 18,
+      "product_id": 10,
+      "product_name": "Salchi burguer ",
+      "unit_price": 160,
+      "quantity": 3,
+      "notes": "",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-04 03:22:33"
+    },
+    {
+      "id": 58,
+      "order_id": 18,
+      "product_id": 9,
+      "product_name": "Kruji salsa",
+      "unit_price": 150,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-04 03:22:33"
+    },
+    {
+      "id": 59,
+      "order_id": 18,
+      "product_id": 24,
+      "product_name": "Papa al horno con carné ",
+      "unit_price": 120,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-04 03:22:33"
+    },
+    {
+      "id": 60,
+      "order_id": 18,
+      "product_id": 2,
+      "product_name": "Dedos de Queso",
+      "unit_price": 110,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-04 03:22:33"
+    },
+    {
+      "id": 61,
+      "order_id": 19,
+      "product_id": 67,
+      "product_name": "Boneless ",
+      "unit_price": 220,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-04 03:26:53"
+    },
+    {
+      "id": 62,
+      "order_id": 19,
+      "product_id": 67,
+      "product_name": "Boneless ",
+      "unit_price": 220,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-04 03:26:53"
+    },
+    {
+      "id": 64,
+      "order_id": 20,
+      "product_id": 68,
+      "product_name": "Promo costilla",
+      "unit_price": 200,
+      "quantity": 1,
+      "notes": "Bbq",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-04 20:56:14"
+    },
+    {
+      "id": 66,
+      "order_id": 21,
+      "product_id": 18,
+      "product_name": "Quesabirria",
+      "unit_price": 100,
+      "quantity": 3,
+      "notes": "",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-04 21:44:23"
+    },
+    {
+      "id": 67,
+      "order_id": 21,
+      "product_id": 25,
+      "product_name": "Papa a la francesa ",
+      "unit_price": 80,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-04 21:44:23"
+    },
+    {
+      "id": 68,
+      "order_id": 22,
+      "product_id": 64,
+      "product_name": "Naranjada",
+      "unit_price": 45,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-04 22:00:39"
+    },
+    {
+      "id": 69,
+      "order_id": 23,
+      "product_id": 46,
+      "product_name": "Promo alitas",
+      "unit_price": 380,
+      "quantity": 1,
+      "notes": "15 hoy y 5 bbq",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-04 22:34:17"
+    },
+    {
+      "id": 70,
+      "order_id": 24,
+      "product_id": 69,
+      "product_name": "Clasica",
+      "unit_price": 150,
+      "quantity": 2,
+      "notes": "",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-05 00:04:49"
+    },
+    {
+      "id": 71,
+      "order_id": 24,
+      "product_id": 17,
+      "product_name": "Burritos ",
+      "unit_price": 130,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-05 00:04:49"
+    },
+    {
+      "id": 77,
+      "order_id": 26,
+      "product_id": 35,
+      "product_name": "refresco coca cola ",
+      "unit_price": 35,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 0,
+      "status": "pending",
+      "created_at": "2026-10-05 00:50:16"
+    },
+    {
+      "id": 78,
+      "order_id": 26,
+      "product_id": 69,
+      "product_name": "Clasica",
+      "unit_price": 150,
+      "quantity": 2,
+      "notes": "",
+      "is_printed_kitchen": 0,
+      "status": "pending",
+      "created_at": "2026-10-05 00:50:16"
+    },
+    {
+      "id": 79,
+      "order_id": 26,
+      "product_id": 17,
+      "product_name": "Burritos ",
+      "unit_price": 130,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 0,
+      "status": "pending",
+      "created_at": "2026-10-05 00:50:16"
+    },
+    {
+      "id": 80,
+      "order_id": 25,
+      "product_id": 3,
+      "product_name": "Alitas 10 pz",
+      "unit_price": 220,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-05 01:06:38"
+    },
+    {
+      "id": 81,
+      "order_id": 25,
+      "product_id": 9,
+      "product_name": "Kruji salsa",
+      "unit_price": 150,
+      "quantity": 1,
+      "notes": "Buffalo, en vez de cebolla col",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-05 01:06:38"
+    },
+    {
+      "id": 82,
+      "order_id": 27,
+      "product_id": 14,
+      "product_name": "Costilla ",
+      "unit_price": 240,
+      "quantity": 1,
+      "notes": "Bbq",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-05 01:23:15"
+    },
+    {
+      "id": 83,
+      "order_id": 27,
+      "product_id": 8,
+      "product_name": "Kruji burguer 🍔",
+      "unit_price": 150,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-05 01:23:15"
+    },
+    {
+      "id": 84,
+      "order_id": 27,
+      "product_id": 2,
+      "product_name": "Dedos de Queso",
+      "unit_price": 110,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-05 01:23:15"
+    },
+    {
+      "id": 98,
+      "order_id": 28,
+      "product_id": 12,
+      "product_name": "Tapia burguer ",
+      "unit_price": 160,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-05 02:27:15"
+    },
+    {
+      "id": 99,
+      "order_id": 30,
+      "product_id": 3,
+      "product_name": "Alitas 10 pz",
+      "unit_price": 220,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-05 02:44:38"
+    },
+    {
+      "id": 111,
+      "order_id": 32,
+      "product_id": 17,
+      "product_name": "Burritos ",
+      "unit_price": 130,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-05 03:05:29"
+    },
+    {
+      "id": 112,
+      "order_id": 32,
+      "product_id": 64,
+      "product_name": "Naranjada",
+      "unit_price": 45,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-05 03:05:29"
+    },
+    {
+      "id": 115,
+      "order_id": 33,
+      "product_id": 69,
+      "product_name": "Clasica",
+      "unit_price": 150,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-05 03:14:46"
+    },
+    {
+      "id": 116,
+      "order_id": 33,
+      "product_id": 35,
+      "product_name": "refresco coca cola ",
+      "unit_price": 35,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-05 03:14:46"
+    },
+    {
+      "id": 117,
+      "order_id": 29,
+      "product_id": 7,
+      "product_name": "Mega tapia ",
+      "unit_price": 190,
+      "quantity": 3,
+      "notes": "",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-05 03:19:26"
+    },
+    {
+      "id": 118,
+      "order_id": 29,
+      "product_id": 12,
+      "product_name": "Tapia burguer ",
+      "unit_price": 160,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-05 03:19:26"
+    },
+    {
+      "id": 119,
+      "order_id": 29,
+      "product_id": 64,
+      "product_name": "Naranjada",
+      "unit_price": 45,
+      "quantity": 2,
+      "notes": "",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-05 03:19:26"
+    },
+    {
+      "id": 120,
+      "order_id": 29,
+      "product_id": 36,
+      "product_name": "agua natural ",
+      "unit_price": 25,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-05 03:19:26"
+    },
+    {
+      "id": 121,
+      "order_id": 29,
+      "product_id": 35,
+      "product_name": "refresco coca cola ",
+      "unit_price": 35,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-05 03:19:26"
+    },
+    {
+      "id": 122,
+      "order_id": 31,
+      "product_id": 3,
+      "product_name": "Alitas 10 pz",
+      "unit_price": 220,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-05 03:43:18"
+    },
+    {
+      "id": 142,
+      "order_id": 35,
+      "product_id": 11,
+      "product_name": "La champi",
+      "unit_price": 160,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-05 04:23:00"
+    },
+    {
+      "id": 143,
+      "order_id": 35,
+      "product_id": 13,
+      "product_name": "Hawai",
+      "unit_price": 150,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-05 04:23:00"
+    },
+    {
+      "id": 144,
+      "order_id": 35,
+      "product_id": 63,
+      "product_name": "Paquete boneless papas",
+      "unit_price": 270,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-05 04:23:00"
+    },
+    {
+      "id": 145,
+      "order_id": 35,
+      "product_id": 37,
+      "product_name": "piña colada ",
+      "unit_price": 70,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-05 04:23:00"
+    },
+    {
+      "id": 146,
+      "order_id": 35,
+      "product_id": 17,
+      "product_name": "Burritos ",
+      "unit_price": 130,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-05 04:23:00"
+    },
+    {
+      "id": 147,
+      "order_id": 35,
+      "product_id": 42,
+      "product_name": "fresa ",
+      "unit_price": 80,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-05 04:23:00"
+    },
+    {
+      "id": 155,
+      "order_id": 36,
+      "product_id": 39,
+      "product_name": "naranjada ",
+      "unit_price": 45,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-05 04:26:09"
+    },
+    {
+      "id": 156,
+      "order_id": 36,
+      "product_id": 24,
+      "product_name": "Papa al horno con carné ",
+      "unit_price": 120,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-05 04:26:09"
+    },
+    {
+      "id": 157,
+      "order_id": 36,
+      "product_id": 15,
+      "product_name": "Tacos",
+      "unit_price": 60,
+      "quantity": 2,
+      "notes": "",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-05 04:26:09"
+    },
+    {
+      "id": 158,
+      "order_id": 36,
+      "product_id": 7,
+      "product_name": "Mega tapia ",
+      "unit_price": 190,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-05 04:26:09"
+    },
+    {
+      "id": 222,
+      "order_id": 38,
+      "product_id": 61,
+      "product_name": "Pieza Alitas",
+      "unit_price": 22,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-05 05:18:03"
+    },
+    {
+      "id": 223,
+      "order_id": 38,
+      "product_id": 60,
+      "product_name": "Alitas 5 pzs",
+      "unit_price": 120,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-05 05:18:03"
+    },
+    {
+      "id": 224,
+      "order_id": 38,
+      "product_id": 35,
+      "product_name": "refresco coca cola ",
+      "unit_price": 35,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-05 05:18:03"
+    },
+    {
+      "id": 225,
+      "order_id": 38,
+      "product_id": 40,
+      "product_name": "cookies  cream ",
+      "unit_price": 80,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-05 05:18:03"
+    },
+    {
+      "id": 226,
+      "order_id": 38,
+      "product_id": 26,
+      "product_name": "Papas gajo",
+      "unit_price": 90,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 0,
+      "status": "pending",
+      "created_at": "2026-10-05 05:18:03"
+    },
+    {
+      "id": 253,
+      "order_id": 41,
+      "product_id": 69,
+      "product_name": "Clasica",
+      "unit_price": 150,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-05 05:37:49"
+    },
+    {
+      "id": 254,
+      "order_id": 41,
+      "product_id": 61,
+      "product_name": "Pieza Alitas",
+      "unit_price": 22,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-05 05:37:49"
+    },
+    {
+      "id": 255,
+      "order_id": 41,
+      "product_id": 62,
+      "product_name": "Pieza boneless",
+      "unit_price": 24,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-05 05:37:49"
+    },
+    {
+      "id": 291,
+      "order_id": 50,
+      "product_id": 8,
+      "product_name": "Kruji burguer 🍔",
+      "unit_price": 150,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 0,
+      "status": "pending",
+      "created_at": "2026-10-05 21:57:46"
+    },
+    {
+      "id": 292,
+      "order_id": 51,
+      "product_id": 65,
+      "product_name": "Limonada",
+      "unit_price": 45,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 0,
+      "status": "pending",
+      "created_at": "2026-10-05 22:10:29"
+    },
+    {
+      "id": 298,
+      "order_id": 52,
+      "product_id": 18,
+      "product_name": "Quesabirria",
+      "unit_price": 100,
+      "quantity": 2,
+      "notes": "",
+      "is_printed_kitchen": 0,
+      "status": "pending",
+      "created_at": "2026-10-05 23:04:43"
+    },
+    {
+      "id": 299,
+      "order_id": 52,
+      "product_id": 38,
+      "product_name": "limonada ",
+      "unit_price": 45,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 0,
+      "status": "pending",
+      "created_at": "2026-10-05 23:04:43"
+    },
+    {
+      "id": 300,
+      "order_id": 52,
+      "product_id": 35,
+      "product_name": "refresco coca cola ",
+      "unit_price": 35,
+      "quantity": 2,
+      "notes": "",
+      "is_printed_kitchen": 0,
+      "status": "pending",
+      "created_at": "2026-10-05 23:04:43"
+    },
+    {
+      "id": 314,
+      "order_id": 59,
+      "product_id": 3,
+      "product_name": "Alitas 10 pz",
+      "unit_price": 220,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-06 01:56:19"
+    },
+    {
+      "id": 315,
+      "order_id": 59,
+      "product_id": 10,
+      "product_name": "Salchi burguer ",
+      "unit_price": 160,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-06 01:56:19"
+    },
+    {
+      "id": 317,
+      "order_id": 61,
+      "product_id": 46,
+      "product_name": "Promo alitas",
+      "unit_price": 380,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-06 03:15:28"
+    },
+    {
+      "id": 324,
+      "order_id": 63,
+      "product_id": 70,
+      "product_name": "Promo quesabirria ",
+      "unit_price": 170,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 0,
+      "status": "pending",
+      "created_at": "2026-10-06 21:32:06"
+    },
+    {
+      "id": 326,
+      "order_id": 64,
+      "product_id": 69,
+      "product_name": "Clasica",
+      "unit_price": 150,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 0,
+      "status": "pending",
+      "created_at": "2026-10-06 21:35:47"
+    },
+    {
+      "id": 332,
+      "order_id": 65,
+      "product_id": 3,
+      "product_name": "Alitas 10 pz",
+      "unit_price": 220,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 0,
+      "status": "pending",
+      "created_at": "2026-10-06 22:32:11"
+    },
+    {
+      "id": 335,
+      "order_id": 66,
+      "product_id": 67,
+      "product_name": "Boneless ",
+      "unit_price": 220,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 0,
+      "status": "pending",
+      "created_at": "2026-10-06 23:18:18"
+    },
+    {
+      "id": 336,
+      "order_id": 66,
+      "product_id": 19,
+      "product_name": "Hot dog clásico ",
+      "unit_price": 110,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 0,
+      "status": "pending",
+      "created_at": "2026-10-06 23:18:18"
+    },
+    {
+      "id": 338,
+      "order_id": 67,
+      "product_id": 8,
+      "product_name": "Kruji burguer 🍔",
+      "unit_price": 150,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 0,
+      "status": "pending",
+      "created_at": "2026-10-06 23:18:55"
+    },
+    {
+      "id": 350,
+      "order_id": 68,
+      "product_id": 14,
+      "product_name": "Costilla ",
+      "unit_price": 240,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-06 23:43:23"
+    },
+    {
+      "id": 351,
+      "order_id": 68,
+      "product_id": 17,
+      "product_name": "Burritos ",
+      "unit_price": 130,
+      "quantity": 1,
+      "notes": "Bisteck ",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-06 23:43:23"
+    },
+    {
+      "id": 352,
+      "order_id": 68,
+      "product_id": 26,
+      "product_name": "Papas gajo",
+      "unit_price": 90,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 1,
+      "status": "cooking",
+      "created_at": "2026-10-06 23:43:23"
+    },
+    {
+      "id": 355,
+      "order_id": 69,
+      "product_id": 70,
+      "product_name": "Promo quesabirria ",
+      "unit_price": 170,
+      "quantity": 1,
+      "notes": "",
+      "is_printed_kitchen": 0,
+      "status": "pending",
+      "created_at": "2026-10-07 00:03:20"
+    }
+  ],
+  "order_item_modifiers": [
+    {
+      "id": 1,
+      "order_item_id": 2,
+      "modifier_option_id": 6,
+      "modifier_name": "BBQ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 2,
+      "order_item_id": 2,
+      "modifier_option_id": 6,
+      "modifier_name": "BBQ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 3,
+      "order_item_id": 2,
+      "modifier_option_id": 6,
+      "modifier_name": "BBQ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 4,
+      "order_item_id": 2,
+      "modifier_option_id": 6,
+      "modifier_name": "BBQ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 5,
+      "order_item_id": 4,
+      "modifier_option_id": 14,
+      "modifier_name": "philadelfia  jalapeño",
+      "price_adjustment": 0
+    },
+    {
+      "id": 6,
+      "order_item_id": 4,
+      "modifier_option_id": 14,
+      "modifier_name": "philadelfia  jalapeño",
+      "price_adjustment": 0
+    },
+    {
+      "id": 7,
+      "order_item_id": 4,
+      "modifier_option_id": 14,
+      "modifier_name": "philadelfia  jalapeño",
+      "price_adjustment": 0
+    },
+    {
+      "id": 8,
+      "order_item_id": 9,
+      "modifier_option_id": 10,
+      "modifier_name": "BBQ HOT ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 9,
+      "order_item_id": 9,
+      "modifier_option_id": 10,
+      "modifier_name": "BBQ HOT ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 10,
+      "order_item_id": 9,
+      "modifier_option_id": 10,
+      "modifier_name": "BBQ HOT ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 11,
+      "order_item_id": 9,
+      "modifier_option_id": 9,
+      "modifier_name": "Mango Habanero",
+      "price_adjustment": 0
+    },
+    {
+      "id": 12,
+      "order_item_id": 9,
+      "modifier_option_id": 9,
+      "modifier_name": "Mango Habanero",
+      "price_adjustment": 0
+    },
+    {
+      "id": 13,
+      "order_item_id": 12,
+      "modifier_option_id": 14,
+      "modifier_name": "philadelfia  jalapeño",
+      "price_adjustment": 0
+    },
+    {
+      "id": 14,
+      "order_item_id": 12,
+      "modifier_option_id": 14,
+      "modifier_name": "philadelfia  jalapeño",
+      "price_adjustment": 0
+    },
+    {
+      "id": 15,
+      "order_item_id": 12,
+      "modifier_option_id": 14,
+      "modifier_name": "philadelfia  jalapeño",
+      "price_adjustment": 0
+    },
+    {
+      "id": 16,
+      "order_item_id": 12,
+      "modifier_option_id": 14,
+      "modifier_name": "philadelfia  jalapeño",
+      "price_adjustment": 0
+    },
+    {
+      "id": 17,
+      "order_item_id": 12,
+      "modifier_option_id": 14,
+      "modifier_name": "philadelfia  jalapeño",
+      "price_adjustment": 0
+    },
+    {
+      "id": 18,
+      "order_item_id": 12,
+      "modifier_option_id": 14,
+      "modifier_name": "philadelfia  jalapeño",
+      "price_adjustment": 0
+    },
+    {
+      "id": 19,
+      "order_item_id": 12,
+      "modifier_option_id": 14,
+      "modifier_name": "philadelfia  jalapeño",
+      "price_adjustment": 0
+    },
+    {
+      "id": 20,
+      "order_item_id": 12,
+      "modifier_option_id": 14,
+      "modifier_name": "philadelfia  jalapeño",
+      "price_adjustment": 0
+    },
+    {
+      "id": 21,
+      "order_item_id": 12,
+      "modifier_option_id": 14,
+      "modifier_name": "philadelfia  jalapeño",
+      "price_adjustment": 0
+    },
+    {
+      "id": 22,
+      "order_item_id": 12,
+      "modifier_option_id": 14,
+      "modifier_name": "philadelfia  jalapeño",
+      "price_adjustment": 0
+    },
+    {
+      "id": 23,
+      "order_item_id": 12,
+      "modifier_option_id": 5,
+      "modifier_name": "Ajo Parmesano",
+      "price_adjustment": 0
+    },
+    {
+      "id": 24,
+      "order_item_id": 12,
+      "modifier_option_id": 5,
+      "modifier_name": "Ajo Parmesano",
+      "price_adjustment": 0
+    },
+    {
+      "id": 25,
+      "order_item_id": 12,
+      "modifier_option_id": 5,
+      "modifier_name": "Ajo Parmesano",
+      "price_adjustment": 0
+    },
+    {
+      "id": 26,
+      "order_item_id": 12,
+      "modifier_option_id": 5,
+      "modifier_name": "Ajo Parmesano",
+      "price_adjustment": 0
+    },
+    {
+      "id": 27,
+      "order_item_id": 12,
+      "modifier_option_id": 5,
+      "modifier_name": "Ajo Parmesano",
+      "price_adjustment": 0
+    },
+    {
+      "id": 28,
+      "order_item_id": 12,
+      "modifier_option_id": 6,
+      "modifier_name": "BBQ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 29,
+      "order_item_id": 12,
+      "modifier_option_id": 6,
+      "modifier_name": "BBQ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 30,
+      "order_item_id": 12,
+      "modifier_option_id": 6,
+      "modifier_name": "BBQ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 31,
+      "order_item_id": 12,
+      "modifier_option_id": 6,
+      "modifier_name": "BBQ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 32,
+      "order_item_id": 12,
+      "modifier_option_id": 6,
+      "modifier_name": "BBQ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 33,
+      "order_item_id": 15,
+      "modifier_option_id": 5,
+      "modifier_name": "Ajo Parmesano",
+      "price_adjustment": 0
+    },
+    {
+      "id": 34,
+      "order_item_id": 15,
+      "modifier_option_id": 5,
+      "modifier_name": "Ajo Parmesano",
+      "price_adjustment": 0
+    },
+    {
+      "id": 35,
+      "order_item_id": 15,
+      "modifier_option_id": 5,
+      "modifier_name": "Ajo Parmesano",
+      "price_adjustment": 0
+    },
+    {
+      "id": 36,
+      "order_item_id": 15,
+      "modifier_option_id": 6,
+      "modifier_name": "BBQ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 37,
+      "order_item_id": 15,
+      "modifier_option_id": 6,
+      "modifier_name": "BBQ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 38,
+      "order_item_id": 15,
+      "modifier_option_id": 6,
+      "modifier_name": "BBQ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 39,
+      "order_item_id": 15,
+      "modifier_option_id": 6,
+      "modifier_name": "BBQ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 40,
+      "order_item_id": 15,
+      "modifier_option_id": 9,
+      "modifier_name": "Mango Habanero",
+      "price_adjustment": 0
+    },
+    {
+      "id": 41,
+      "order_item_id": 15,
+      "modifier_option_id": 9,
+      "modifier_name": "Mango Habanero",
+      "price_adjustment": 0
+    },
+    {
+      "id": 42,
+      "order_item_id": 15,
+      "modifier_option_id": 9,
+      "modifier_name": "Mango Habanero",
+      "price_adjustment": 0
+    },
+    {
+      "id": 43,
+      "order_item_id": 16,
+      "modifier_option_id": 6,
+      "modifier_name": "BBQ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 44,
+      "order_item_id": 16,
+      "modifier_option_id": 6,
+      "modifier_name": "BBQ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 45,
+      "order_item_id": 16,
+      "modifier_option_id": 6,
+      "modifier_name": "BBQ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 46,
+      "order_item_id": 16,
+      "modifier_option_id": 9,
+      "modifier_name": "Mango Habanero",
+      "price_adjustment": 0
+    },
+    {
+      "id": 47,
+      "order_item_id": 16,
+      "modifier_option_id": 9,
+      "modifier_name": "Mango Habanero",
+      "price_adjustment": 0
+    },
+    {
+      "id": 48,
+      "order_item_id": 16,
+      "modifier_option_id": 9,
+      "modifier_name": "Mango Habanero",
+      "price_adjustment": 0
+    },
+    {
+      "id": 49,
+      "order_item_id": 16,
+      "modifier_option_id": 9,
+      "modifier_name": "Mango Habanero",
+      "price_adjustment": 0
+    },
+    {
+      "id": 50,
+      "order_item_id": 16,
+      "modifier_option_id": 11,
+      "modifier_name": "CHIPOTLE",
+      "price_adjustment": 0
+    },
+    {
+      "id": 51,
+      "order_item_id": 16,
+      "modifier_option_id": 11,
+      "modifier_name": "CHIPOTLE",
+      "price_adjustment": 0
+    },
+    {
+      "id": 52,
+      "order_item_id": 16,
+      "modifier_option_id": 11,
+      "modifier_name": "CHIPOTLE",
+      "price_adjustment": 0
+    },
+    {
+      "id": 53,
+      "order_item_id": 16,
+      "modifier_option_id": 11,
+      "modifier_name": "CHIPOTLE",
+      "price_adjustment": 0
+    },
+    {
+      "id": 54,
+      "order_item_id": 16,
+      "modifier_option_id": 10,
+      "modifier_name": "BBQ HOT ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 55,
+      "order_item_id": 16,
+      "modifier_option_id": 10,
+      "modifier_name": "BBQ HOT ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 56,
+      "order_item_id": 16,
+      "modifier_option_id": 10,
+      "modifier_name": "BBQ HOT ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 57,
+      "order_item_id": 16,
+      "modifier_option_id": 7,
+      "modifier_name": "Buffalo",
+      "price_adjustment": 0
+    },
+    {
+      "id": 58,
+      "order_item_id": 16,
+      "modifier_option_id": 7,
+      "modifier_name": "Buffalo",
+      "price_adjustment": 0
+    },
+    {
+      "id": 59,
+      "order_item_id": 16,
+      "modifier_option_id": 7,
+      "modifier_name": "Buffalo",
+      "price_adjustment": 0
+    },
+    {
+      "id": 60,
+      "order_item_id": 16,
+      "modifier_option_id": 7,
+      "modifier_name": "Buffalo",
+      "price_adjustment": 0
+    },
+    {
+      "id": 61,
+      "order_item_id": 16,
+      "modifier_option_id": 13,
+      "modifier_name": "parmesano",
+      "price_adjustment": 0
+    },
+    {
+      "id": 111,
+      "order_item_id": 32,
+      "modifier_option_id": 14,
+      "modifier_name": "philadelfia  jalapeño",
+      "price_adjustment": 0
+    },
+    {
+      "id": 112,
+      "order_item_id": 32,
+      "modifier_option_id": 14,
+      "modifier_name": "philadelfia  jalapeño",
+      "price_adjustment": 0
+    },
+    {
+      "id": 113,
+      "order_item_id": 32,
+      "modifier_option_id": 9,
+      "modifier_name": "Mango Habanero",
+      "price_adjustment": 0
+    },
+    {
+      "id": 114,
+      "order_item_id": 32,
+      "modifier_option_id": 9,
+      "modifier_name": "Mango Habanero",
+      "price_adjustment": 0
+    },
+    {
+      "id": 115,
+      "order_item_id": 32,
+      "modifier_option_id": 9,
+      "modifier_name": "Mango Habanero",
+      "price_adjustment": 0
+    },
+    {
+      "id": 126,
+      "order_item_id": 37,
+      "modifier_option_id": 11,
+      "modifier_name": "CHIPOTLE",
+      "price_adjustment": 0
+    },
+    {
+      "id": 127,
+      "order_item_id": 37,
+      "modifier_option_id": 11,
+      "modifier_name": "CHIPOTLE",
+      "price_adjustment": 0
+    },
+    {
+      "id": 128,
+      "order_item_id": 37,
+      "modifier_option_id": 11,
+      "modifier_name": "CHIPOTLE",
+      "price_adjustment": 0
+    },
+    {
+      "id": 129,
+      "order_item_id": 37,
+      "modifier_option_id": 11,
+      "modifier_name": "CHIPOTLE",
+      "price_adjustment": 0
+    },
+    {
+      "id": 130,
+      "order_item_id": 37,
+      "modifier_option_id": 11,
+      "modifier_name": "CHIPOTLE",
+      "price_adjustment": 0
+    },
+    {
+      "id": 131,
+      "order_item_id": 37,
+      "modifier_option_id": 11,
+      "modifier_name": "CHIPOTLE",
+      "price_adjustment": 0
+    },
+    {
+      "id": 132,
+      "order_item_id": 37,
+      "modifier_option_id": 11,
+      "modifier_name": "CHIPOTLE",
+      "price_adjustment": 0
+    },
+    {
+      "id": 133,
+      "order_item_id": 37,
+      "modifier_option_id": 11,
+      "modifier_name": "CHIPOTLE",
+      "price_adjustment": 0
+    },
+    {
+      "id": 134,
+      "order_item_id": 37,
+      "modifier_option_id": 11,
+      "modifier_name": "CHIPOTLE",
+      "price_adjustment": 0
+    },
+    {
+      "id": 135,
+      "order_item_id": 37,
+      "modifier_option_id": 11,
+      "modifier_name": "CHIPOTLE",
+      "price_adjustment": 0
+    },
+    {
+      "id": 136,
+      "order_item_id": 39,
+      "modifier_option_id": 5,
+      "modifier_name": "Ajo Parmesano",
+      "price_adjustment": 0
+    },
+    {
+      "id": 137,
+      "order_item_id": 39,
+      "modifier_option_id": 5,
+      "modifier_name": "Ajo Parmesano",
+      "price_adjustment": 0
+    },
+    {
+      "id": 138,
+      "order_item_id": 39,
+      "modifier_option_id": 5,
+      "modifier_name": "Ajo Parmesano",
+      "price_adjustment": 0
+    },
+    {
+      "id": 139,
+      "order_item_id": 39,
+      "modifier_option_id": 5,
+      "modifier_name": "Ajo Parmesano",
+      "price_adjustment": 0
+    },
+    {
+      "id": 140,
+      "order_item_id": 39,
+      "modifier_option_id": 5,
+      "modifier_name": "Ajo Parmesano",
+      "price_adjustment": 0
+    },
+    {
+      "id": 141,
+      "order_item_id": 39,
+      "modifier_option_id": 6,
+      "modifier_name": "BBQ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 142,
+      "order_item_id": 39,
+      "modifier_option_id": 6,
+      "modifier_name": "BBQ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 143,
+      "order_item_id": 39,
+      "modifier_option_id": 6,
+      "modifier_name": "BBQ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 144,
+      "order_item_id": 39,
+      "modifier_option_id": 6,
+      "modifier_name": "BBQ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 145,
+      "order_item_id": 40,
+      "modifier_option_id": 14,
+      "modifier_name": "philadelfia  jalapeño",
+      "price_adjustment": 0
+    },
+    {
+      "id": 146,
+      "order_item_id": 40,
+      "modifier_option_id": 14,
+      "modifier_name": "philadelfia  jalapeño",
+      "price_adjustment": 0
+    },
+    {
+      "id": 147,
+      "order_item_id": 40,
+      "modifier_option_id": 14,
+      "modifier_name": "philadelfia  jalapeño",
+      "price_adjustment": 0
+    },
+    {
+      "id": 148,
+      "order_item_id": 40,
+      "modifier_option_id": 14,
+      "modifier_name": "philadelfia  jalapeño",
+      "price_adjustment": 0
+    },
+    {
+      "id": 149,
+      "order_item_id": 40,
+      "modifier_option_id": 14,
+      "modifier_name": "philadelfia  jalapeño",
+      "price_adjustment": 0
+    },
+    {
+      "id": 150,
+      "order_item_id": 40,
+      "modifier_option_id": 14,
+      "modifier_name": "philadelfia  jalapeño",
+      "price_adjustment": 0
+    },
+    {
+      "id": 151,
+      "order_item_id": 40,
+      "modifier_option_id": 14,
+      "modifier_name": "philadelfia  jalapeño",
+      "price_adjustment": 0
+    },
+    {
+      "id": 152,
+      "order_item_id": 40,
+      "modifier_option_id": 14,
+      "modifier_name": "philadelfia  jalapeño",
+      "price_adjustment": 0
+    },
+    {
+      "id": 153,
+      "order_item_id": 40,
+      "modifier_option_id": 14,
+      "modifier_name": "philadelfia  jalapeño",
+      "price_adjustment": 0
+    },
+    {
+      "id": 154,
+      "order_item_id": 40,
+      "modifier_option_id": 14,
+      "modifier_name": "philadelfia  jalapeño",
+      "price_adjustment": 0
+    },
+    {
+      "id": 165,
+      "order_item_id": 56,
+      "modifier_option_id": 6,
+      "modifier_name": "BBQ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 166,
+      "order_item_id": 56,
+      "modifier_option_id": 6,
+      "modifier_name": "BBQ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 167,
+      "order_item_id": 56,
+      "modifier_option_id": 6,
+      "modifier_name": "BBQ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 168,
+      "order_item_id": 56,
+      "modifier_option_id": 6,
+      "modifier_name": "BBQ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 169,
+      "order_item_id": 56,
+      "modifier_option_id": 6,
+      "modifier_name": "BBQ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 170,
+      "order_item_id": 61,
+      "modifier_option_id": 14,
+      "modifier_name": "philadelfia  jalapeño",
+      "price_adjustment": 0
+    },
+    {
+      "id": 171,
+      "order_item_id": 61,
+      "modifier_option_id": 14,
+      "modifier_name": "philadelfia  jalapeño",
+      "price_adjustment": 0
+    },
+    {
+      "id": 172,
+      "order_item_id": 61,
+      "modifier_option_id": 14,
+      "modifier_name": "philadelfia  jalapeño",
+      "price_adjustment": 0
+    },
+    {
+      "id": 173,
+      "order_item_id": 61,
+      "modifier_option_id": 14,
+      "modifier_name": "philadelfia  jalapeño",
+      "price_adjustment": 0
+    },
+    {
+      "id": 174,
+      "order_item_id": 61,
+      "modifier_option_id": 14,
+      "modifier_name": "philadelfia  jalapeño",
+      "price_adjustment": 0
+    },
+    {
+      "id": 175,
+      "order_item_id": 61,
+      "modifier_option_id": 11,
+      "modifier_name": "CHIPOTLE",
+      "price_adjustment": 0
+    },
+    {
+      "id": 176,
+      "order_item_id": 61,
+      "modifier_option_id": 11,
+      "modifier_name": "CHIPOTLE",
+      "price_adjustment": 0
+    },
+    {
+      "id": 177,
+      "order_item_id": 61,
+      "modifier_option_id": 11,
+      "modifier_name": "CHIPOTLE",
+      "price_adjustment": 0
+    },
+    {
+      "id": 178,
+      "order_item_id": 61,
+      "modifier_option_id": 11,
+      "modifier_name": "CHIPOTLE",
+      "price_adjustment": 0
+    },
+    {
+      "id": 179,
+      "order_item_id": 61,
+      "modifier_option_id": 11,
+      "modifier_name": "CHIPOTLE",
+      "price_adjustment": 0
+    },
+    {
+      "id": 180,
+      "order_item_id": 62,
+      "modifier_option_id": 13,
+      "modifier_name": "parmesano",
+      "price_adjustment": 0
+    },
+    {
+      "id": 181,
+      "order_item_id": 62,
+      "modifier_option_id": 13,
+      "modifier_name": "parmesano",
+      "price_adjustment": 0
+    },
+    {
+      "id": 182,
+      "order_item_id": 62,
+      "modifier_option_id": 13,
+      "modifier_name": "parmesano",
+      "price_adjustment": 0
+    },
+    {
+      "id": 183,
+      "order_item_id": 62,
+      "modifier_option_id": 13,
+      "modifier_name": "parmesano",
+      "price_adjustment": 0
+    },
+    {
+      "id": 184,
+      "order_item_id": 62,
+      "modifier_option_id": 13,
+      "modifier_name": "parmesano",
+      "price_adjustment": 0
+    },
+    {
+      "id": 185,
+      "order_item_id": 62,
+      "modifier_option_id": 10,
+      "modifier_name": "BBQ HOT ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 186,
+      "order_item_id": 62,
+      "modifier_option_id": 10,
+      "modifier_name": "BBQ HOT ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 187,
+      "order_item_id": 62,
+      "modifier_option_id": 10,
+      "modifier_name": "BBQ HOT ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 188,
+      "order_item_id": 62,
+      "modifier_option_id": 10,
+      "modifier_name": "BBQ HOT ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 189,
+      "order_item_id": 62,
+      "modifier_option_id": 10,
+      "modifier_name": "BBQ HOT ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 190,
+      "order_item_id": 69,
+      "modifier_option_id": 10,
+      "modifier_name": "BBQ HOT ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 191,
+      "order_item_id": 69,
+      "modifier_option_id": 10,
+      "modifier_name": "BBQ HOT ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 192,
+      "order_item_id": 69,
+      "modifier_option_id": 10,
+      "modifier_name": "BBQ HOT ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 193,
+      "order_item_id": 69,
+      "modifier_option_id": 10,
+      "modifier_name": "BBQ HOT ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 194,
+      "order_item_id": 69,
+      "modifier_option_id": 10,
+      "modifier_name": "BBQ HOT ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 195,
+      "order_item_id": 69,
+      "modifier_option_id": 10,
+      "modifier_name": "BBQ HOT ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 196,
+      "order_item_id": 69,
+      "modifier_option_id": 10,
+      "modifier_name": "BBQ HOT ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 197,
+      "order_item_id": 69,
+      "modifier_option_id": 10,
+      "modifier_name": "BBQ HOT ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 198,
+      "order_item_id": 69,
+      "modifier_option_id": 10,
+      "modifier_name": "BBQ HOT ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 199,
+      "order_item_id": 69,
+      "modifier_option_id": 10,
+      "modifier_name": "BBQ HOT ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 200,
+      "order_item_id": 69,
+      "modifier_option_id": 6,
+      "modifier_name": "BBQ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 201,
+      "order_item_id": 69,
+      "modifier_option_id": 6,
+      "modifier_name": "BBQ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 202,
+      "order_item_id": 69,
+      "modifier_option_id": 6,
+      "modifier_name": "BBQ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 203,
+      "order_item_id": 69,
+      "modifier_option_id": 6,
+      "modifier_name": "BBQ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 204,
+      "order_item_id": 69,
+      "modifier_option_id": 6,
+      "modifier_name": "BBQ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 215,
+      "order_item_id": 80,
+      "modifier_option_id": 7,
+      "modifier_name": "Buffalo",
+      "price_adjustment": 0
+    },
+    {
+      "id": 216,
+      "order_item_id": 80,
+      "modifier_option_id": 7,
+      "modifier_name": "Buffalo",
+      "price_adjustment": 0
+    },
+    {
+      "id": 217,
+      "order_item_id": 80,
+      "modifier_option_id": 7,
+      "modifier_name": "Buffalo",
+      "price_adjustment": 0
+    },
+    {
+      "id": 218,
+      "order_item_id": 80,
+      "modifier_option_id": 14,
+      "modifier_name": "philadelfia  jalapeño",
+      "price_adjustment": 0
+    },
+    {
+      "id": 219,
+      "order_item_id": 80,
+      "modifier_option_id": 14,
+      "modifier_name": "philadelfia  jalapeño",
+      "price_adjustment": 0
+    },
+    {
+      "id": 220,
+      "order_item_id": 80,
+      "modifier_option_id": 14,
+      "modifier_name": "philadelfia  jalapeño",
+      "price_adjustment": 0
+    },
+    {
+      "id": 221,
+      "order_item_id": 80,
+      "modifier_option_id": 14,
+      "modifier_name": "philadelfia  jalapeño",
+      "price_adjustment": 0
+    },
+    {
+      "id": 222,
+      "order_item_id": 80,
+      "modifier_option_id": 10,
+      "modifier_name": "BBQ HOT ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 223,
+      "order_item_id": 80,
+      "modifier_option_id": 10,
+      "modifier_name": "BBQ HOT ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 224,
+      "order_item_id": 80,
+      "modifier_option_id": 10,
+      "modifier_name": "BBQ HOT ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 235,
+      "order_item_id": 99,
+      "modifier_option_id": 6,
+      "modifier_name": "BBQ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 236,
+      "order_item_id": 99,
+      "modifier_option_id": 6,
+      "modifier_name": "BBQ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 237,
+      "order_item_id": 99,
+      "modifier_option_id": 6,
+      "modifier_name": "BBQ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 238,
+      "order_item_id": 99,
+      "modifier_option_id": 6,
+      "modifier_name": "BBQ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 239,
+      "order_item_id": 99,
+      "modifier_option_id": 7,
+      "modifier_name": "Buffalo",
+      "price_adjustment": 0
+    },
+    {
+      "id": 240,
+      "order_item_id": 99,
+      "modifier_option_id": 7,
+      "modifier_name": "Buffalo",
+      "price_adjustment": 0
+    },
+    {
+      "id": 241,
+      "order_item_id": 99,
+      "modifier_option_id": 7,
+      "modifier_name": "Buffalo",
+      "price_adjustment": 0
+    },
+    {
+      "id": 242,
+      "order_item_id": 99,
+      "modifier_option_id": 7,
+      "modifier_name": "Buffalo",
+      "price_adjustment": 0
+    },
+    {
+      "id": 243,
+      "order_item_id": 99,
+      "modifier_option_id": 9,
+      "modifier_name": "Mango Habanero",
+      "price_adjustment": 0
+    },
+    {
+      "id": 244,
+      "order_item_id": 99,
+      "modifier_option_id": 9,
+      "modifier_name": "Mango Habanero",
+      "price_adjustment": 0
+    },
+    {
+      "id": 255,
+      "order_item_id": 122,
+      "modifier_option_id": 6,
+      "modifier_name": "BBQ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 256,
+      "order_item_id": 122,
+      "modifier_option_id": 6,
+      "modifier_name": "BBQ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 257,
+      "order_item_id": 122,
+      "modifier_option_id": 6,
+      "modifier_name": "BBQ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 258,
+      "order_item_id": 122,
+      "modifier_option_id": 6,
+      "modifier_name": "BBQ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 259,
+      "order_item_id": 122,
+      "modifier_option_id": 6,
+      "modifier_name": "BBQ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 260,
+      "order_item_id": 122,
+      "modifier_option_id": 9,
+      "modifier_name": "Mango Habanero",
+      "price_adjustment": 0
+    },
+    {
+      "id": 261,
+      "order_item_id": 122,
+      "modifier_option_id": 9,
+      "modifier_name": "Mango Habanero",
+      "price_adjustment": 0
+    },
+    {
+      "id": 262,
+      "order_item_id": 122,
+      "modifier_option_id": 9,
+      "modifier_name": "Mango Habanero",
+      "price_adjustment": 0
+    },
+    {
+      "id": 263,
+      "order_item_id": 122,
+      "modifier_option_id": 9,
+      "modifier_name": "Mango Habanero",
+      "price_adjustment": 0
+    },
+    {
+      "id": 264,
+      "order_item_id": 122,
+      "modifier_option_id": 9,
+      "modifier_name": "Mango Habanero",
+      "price_adjustment": 0
+    },
+    {
+      "id": 461,
+      "order_item_id": 314,
+      "modifier_option_id": 6,
+      "modifier_name": "BBQ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 462,
+      "order_item_id": 314,
+      "modifier_option_id": 6,
+      "modifier_name": "BBQ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 463,
+      "order_item_id": 314,
+      "modifier_option_id": 6,
+      "modifier_name": "BBQ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 464,
+      "order_item_id": 314,
+      "modifier_option_id": 6,
+      "modifier_name": "BBQ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 465,
+      "order_item_id": 314,
+      "modifier_option_id": 6,
+      "modifier_name": "BBQ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 466,
+      "order_item_id": 314,
+      "modifier_option_id": 9,
+      "modifier_name": "Mango Habanero",
+      "price_adjustment": 0
+    },
+    {
+      "id": 467,
+      "order_item_id": 314,
+      "modifier_option_id": 9,
+      "modifier_name": "Mango Habanero",
+      "price_adjustment": 0
+    },
+    {
+      "id": 468,
+      "order_item_id": 314,
+      "modifier_option_id": 9,
+      "modifier_name": "Mango Habanero",
+      "price_adjustment": 0
+    },
+    {
+      "id": 469,
+      "order_item_id": 314,
+      "modifier_option_id": 9,
+      "modifier_name": "Mango Habanero",
+      "price_adjustment": 0
+    },
+    {
+      "id": 470,
+      "order_item_id": 314,
+      "modifier_option_id": 9,
+      "modifier_name": "Mango Habanero",
+      "price_adjustment": 0
+    },
+    {
+      "id": 476,
+      "order_item_id": 317,
+      "modifier_option_id": 10,
+      "modifier_name": "BBQ HOT ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 477,
+      "order_item_id": 317,
+      "modifier_option_id": 10,
+      "modifier_name": "BBQ HOT ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 478,
+      "order_item_id": 317,
+      "modifier_option_id": 10,
+      "modifier_name": "BBQ HOT ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 479,
+      "order_item_id": 317,
+      "modifier_option_id": 10,
+      "modifier_name": "BBQ HOT ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 480,
+      "order_item_id": 317,
+      "modifier_option_id": 10,
+      "modifier_name": "BBQ HOT ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 481,
+      "order_item_id": 317,
+      "modifier_option_id": 10,
+      "modifier_name": "BBQ HOT ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 482,
+      "order_item_id": 317,
+      "modifier_option_id": 10,
+      "modifier_name": "BBQ HOT ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 483,
+      "order_item_id": 317,
+      "modifier_option_id": 10,
+      "modifier_name": "BBQ HOT ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 484,
+      "order_item_id": 317,
+      "modifier_option_id": 10,
+      "modifier_name": "BBQ HOT ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 485,
+      "order_item_id": 317,
+      "modifier_option_id": 10,
+      "modifier_name": "BBQ HOT ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 486,
+      "order_item_id": 317,
+      "modifier_option_id": 10,
+      "modifier_name": "BBQ HOT ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 487,
+      "order_item_id": 317,
+      "modifier_option_id": 10,
+      "modifier_name": "BBQ HOT ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 488,
+      "order_item_id": 317,
+      "modifier_option_id": 10,
+      "modifier_name": "BBQ HOT ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 489,
+      "order_item_id": 317,
+      "modifier_option_id": 10,
+      "modifier_name": "BBQ HOT ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 490,
+      "order_item_id": 317,
+      "modifier_option_id": 10,
+      "modifier_name": "BBQ HOT ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 491,
+      "order_item_id": 317,
+      "modifier_option_id": 10,
+      "modifier_name": "BBQ HOT ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 492,
+      "order_item_id": 317,
+      "modifier_option_id": 10,
+      "modifier_name": "BBQ HOT ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 493,
+      "order_item_id": 317,
+      "modifier_option_id": 10,
+      "modifier_name": "BBQ HOT ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 494,
+      "order_item_id": 317,
+      "modifier_option_id": 10,
+      "modifier_name": "BBQ HOT ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 495,
+      "order_item_id": 317,
+      "modifier_option_id": 10,
+      "modifier_name": "BBQ HOT ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 509,
+      "order_item_id": 335,
+      "modifier_option_id": 6,
+      "modifier_name": "BBQ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 510,
+      "order_item_id": 335,
+      "modifier_option_id": 6,
+      "modifier_name": "BBQ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 511,
+      "order_item_id": 335,
+      "modifier_option_id": 6,
+      "modifier_name": "BBQ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 512,
+      "order_item_id": 335,
+      "modifier_option_id": 6,
+      "modifier_name": "BBQ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 513,
+      "order_item_id": 335,
+      "modifier_option_id": 6,
+      "modifier_name": "BBQ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 514,
+      "order_item_id": 335,
+      "modifier_option_id": 6,
+      "modifier_name": "BBQ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 515,
+      "order_item_id": 335,
+      "modifier_option_id": 6,
+      "modifier_name": "BBQ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 516,
+      "order_item_id": 335,
+      "modifier_option_id": 6,
+      "modifier_name": "BBQ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 517,
+      "order_item_id": 335,
+      "modifier_option_id": 6,
+      "modifier_name": "BBQ",
+      "price_adjustment": 0
+    },
+    {
+      "id": 518,
+      "order_item_id": 335,
+      "modifier_option_id": 6,
+      "modifier_name": "BBQ",
+      "price_adjustment": 0
+    }
+  ],
+  "payments": [
+    {
+      "id": 1,
+      "order_id": 1,
+      "shift_id": 1,
+      "amount": 110,
+      "method": "app",
+      "amount_tendered": 110,
+      "change_amount": 0,
+      "created_at": "2026-10-03 04:30:35"
+    },
+    {
+      "id": 2,
+      "order_id": 2,
+      "shift_id": 2,
+      "amount": 120,
+      "method": "cash",
+      "amount_tendered": 120,
+      "change_amount": 0,
+      "created_at": "2026-10-03 05:07:49"
+    },
+    {
+      "id": 3,
+      "order_id": 3,
+      "shift_id": 3,
+      "amount": 60,
+      "method": "cash",
+      "amount_tendered": 60,
+      "change_amount": 0,
+      "created_at": "2026-10-03 06:00:47"
+    },
+    {
+      "id": 4,
+      "order_id": 5,
+      "shift_id": 4,
+      "amount": 240,
+      "method": "transfer",
+      "amount_tendered": 240,
+      "change_amount": 0,
+      "created_at": "2026-10-03 20:23:16"
+    },
+    {
+      "id": 5,
+      "order_id": 4,
+      "shift_id": 5,
+      "amount": 120,
+      "method": "app",
+      "amount_tendered": 120,
+      "change_amount": 0,
+      "created_at": "2026-10-03 20:42:06"
+    },
+    {
+      "id": 6,
+      "order_id": 6,
+      "shift_id": 6,
+      "amount": 310,
+      "method": "card",
+      "amount_tendered": 310,
+      "change_amount": 0,
+      "created_at": "2026-10-03 21:19:35"
+    },
+    {
+      "id": 7,
+      "order_id": 8,
+      "shift_id": 6,
+      "amount": 240,
+      "method": "card",
+      "amount_tendered": 240,
+      "change_amount": 0,
+      "created_at": "2026-10-03 21:44:47"
+    },
+    {
+      "id": 8,
+      "order_id": 7,
+      "shift_id": 6,
+      "amount": 120,
+      "method": "cash",
+      "amount_tendered": 120,
+      "change_amount": 0,
+      "created_at": "2026-10-03 22:07:48"
+    },
+    {
+      "id": 9,
+      "order_id": 9,
+      "shift_id": 6,
+      "amount": 680,
+      "method": "card",
+      "amount_tendered": 680,
+      "change_amount": 0,
+      "created_at": "2026-10-03 22:40:23"
+    },
+    {
+      "id": 10,
+      "order_id": 10,
+      "shift_id": 6,
+      "amount": 220,
+      "method": "cash",
+      "amount_tendered": 220,
+      "change_amount": 0,
+      "created_at": "2026-10-03 23:57:17"
+    },
+    {
+      "id": 11,
+      "order_id": 14,
+      "shift_id": 6,
+      "amount": 160,
+      "method": "cash",
+      "amount_tendered": 160,
+      "change_amount": 0,
+      "created_at": "2026-10-04 01:01:29"
+    },
+    {
+      "id": 12,
+      "order_id": 13,
+      "shift_id": 6,
+      "amount": 320,
+      "method": "transfer",
+      "amount_tendered": 320,
+      "change_amount": 0,
+      "created_at": "2026-10-04 01:37:00"
+    },
+    {
+      "id": 13,
+      "order_id": 12,
+      "shift_id": 6,
+      "amount": 440,
+      "method": "cash",
+      "amount_tendered": 440,
+      "change_amount": 0,
+      "created_at": "2026-10-04 01:37:28"
+    },
+    {
+      "id": 14,
+      "order_id": 17,
+      "shift_id": 6,
+      "amount": 720,
+      "method": "card",
+      "amount_tendered": 720,
+      "change_amount": 0,
+      "created_at": "2026-10-04 02:11:26"
+    },
+    {
+      "id": 15,
+      "order_id": 16,
+      "shift_id": 6,
+      "amount": 120,
+      "method": "cash",
+      "amount_tendered": 120,
+      "change_amount": 0,
+      "created_at": "2026-10-04 02:42:40"
+    },
+    {
+      "id": 16,
+      "order_id": 15,
+      "shift_id": 6,
+      "amount": 250,
+      "method": "cash",
+      "amount_tendered": 250,
+      "change_amount": 0,
+      "created_at": "2026-10-04 02:45:32"
+    },
+    {
+      "id": 17,
+      "order_id": 11,
+      "shift_id": 6,
+      "amount": 380,
+      "method": "cash",
+      "amount_tendered": 380,
+      "change_amount": 0,
+      "created_at": "2026-10-04 02:45:41"
+    },
+    {
+      "id": 18,
+      "order_id": 19,
+      "shift_id": 6,
+      "amount": 440,
+      "method": "transfer",
+      "amount_tendered": 440,
+      "change_amount": 0,
+      "created_at": "2026-10-04 03:43:25"
+    },
+    {
+      "id": 19,
+      "order_id": 18,
+      "shift_id": 6,
+      "amount": 980,
+      "method": "cash",
+      "amount_tendered": 1000,
+      "change_amount": 20,
+      "created_at": "2026-10-04 03:49:56"
+    },
+    {
+      "id": 20,
+      "order_id": 21,
+      "shift_id": 7,
+      "amount": 380,
+      "method": "cash",
+      "amount_tendered": 380,
+      "change_amount": 0,
+      "created_at": "2026-10-04 22:39:36"
+    },
+    {
+      "id": 21,
+      "order_id": 20,
+      "shift_id": 7,
+      "amount": 200,
+      "method": "cash",
+      "amount_tendered": 200,
+      "change_amount": 0,
+      "created_at": "2026-10-04 22:40:14"
+    },
+    {
+      "id": 22,
+      "order_id": 23,
+      "shift_id": 7,
+      "amount": 380,
+      "method": "card",
+      "amount_tendered": 380,
+      "change_amount": 0,
+      "created_at": "2026-10-04 23:55:14"
+    },
+    {
+      "id": 23,
+      "order_id": 26,
+      "shift_id": 7,
+      "amount": 465,
+      "method": "cash",
+      "amount_tendered": 465,
+      "change_amount": 0,
+      "created_at": "2026-10-05 00:50:19"
+    },
+    {
+      "id": 24,
+      "order_id": 25,
+      "shift_id": 7,
+      "amount": 370,
+      "method": "cash",
+      "amount_tendered": 370,
+      "change_amount": 0,
+      "created_at": "2026-10-05 01:24:02"
+    },
+    {
+      "id": 25,
+      "order_id": 27,
+      "shift_id": 7,
+      "amount": 500,
+      "method": "app",
+      "amount_tendered": 500,
+      "change_amount": 0,
+      "created_at": "2026-10-05 01:43:58"
+    },
+    {
+      "id": 26,
+      "order_id": 28,
+      "shift_id": 7,
+      "amount": 160,
+      "method": "cash",
+      "amount_tendered": 160,
+      "change_amount": 0,
+      "created_at": "2026-10-05 02:27:19"
+    },
+    {
+      "id": 27,
+      "order_id": 30,
+      "shift_id": 7,
+      "amount": 220,
+      "method": "cash",
+      "amount_tendered": 220,
+      "change_amount": 0,
+      "created_at": "2026-10-05 02:45:13"
+    },
+    {
+      "id": 28,
+      "order_id": 29,
+      "shift_id": 7,
+      "amount": 880,
+      "method": "cash",
+      "amount_tendered": 950,
+      "change_amount": 70,
+      "created_at": "2026-10-05 03:20:01"
+    },
+    {
+      "id": 29,
+      "order_id": 31,
+      "shift_id": 7,
+      "amount": 220,
+      "method": "cash",
+      "amount_tendered": 500,
+      "change_amount": 280,
+      "created_at": "2026-10-05 03:43:20"
+    },
+    {
+      "id": 30,
+      "order_id": 32,
+      "shift_id": 7,
+      "amount": 175,
+      "method": "transfer",
+      "amount_tendered": 175,
+      "change_amount": 0,
+      "created_at": "2026-10-05 03:57:33"
+    },
+    {
+      "id": 31,
+      "order_id": 33,
+      "shift_id": 7,
+      "amount": 185,
+      "method": "cash",
+      "amount_tendered": 500,
+      "change_amount": 315,
+      "created_at": "2026-10-05 03:57:41"
+    },
+    {
+      "id": 32,
+      "order_id": 24,
+      "shift_id": 8,
+      "amount": 430,
+      "method": "cash",
+      "amount_tendered": 430,
+      "change_amount": 0,
+      "created_at": "2026-10-05 04:12:26"
+    },
+    {
+      "id": 33,
+      "order_id": 22,
+      "shift_id": 8,
+      "amount": 45,
+      "method": "cash",
+      "amount_tendered": 45,
+      "change_amount": 0,
+      "created_at": "2026-10-05 04:12:31"
+    },
+    {
+      "id": 34,
+      "order_id": 35,
+      "shift_id": 9,
+      "amount": 860,
+      "method": "app",
+      "amount_tendered": 860,
+      "change_amount": 0,
+      "created_at": "2026-10-05 04:24:11"
+    },
+    {
+      "id": 35,
+      "order_id": 36,
+      "shift_id": 9,
+      "amount": 475,
+      "method": "cash",
+      "amount_tendered": 475,
+      "change_amount": 0,
+      "created_at": "2026-10-05 04:26:11"
+    },
+    {
+      "id": 36,
+      "order_id": 38,
+      "shift_id": 9,
+      "amount": 381.7,
+      "method": "cash",
+      "amount_tendered": 500,
+      "change_amount": 118.30000000000001,
+      "created_at": "2026-10-05 05:18:31"
+    },
+    {
+      "id": 37,
+      "order_id": 41,
+      "shift_id": 9,
+      "amount": 196,
+      "method": "cash",
+      "amount_tendered": 200,
+      "change_amount": 4,
+      "created_at": "2026-10-05 05:37:53"
+    },
+    {
+      "id": 38,
+      "order_id": 50,
+      "shift_id": 10,
+      "amount": 150,
+      "method": "cash",
+      "amount_tendered": 150,
+      "change_amount": 0,
+      "created_at": "2026-10-05 21:57:48"
+    },
+    {
+      "id": 39,
+      "order_id": 51,
+      "shift_id": 10,
+      "amount": 45,
+      "method": "cash",
+      "amount_tendered": 45,
+      "change_amount": 0,
+      "created_at": "2026-10-05 22:10:32"
+    },
+    {
+      "id": 40,
+      "order_id": 52,
+      "shift_id": 10,
+      "amount": 315,
+      "method": "cash",
+      "amount_tendered": 315,
+      "change_amount": 0,
+      "created_at": "2026-10-05 23:04:46"
+    },
+    {
+      "id": 41,
+      "order_id": 59,
+      "shift_id": 10,
+      "amount": 380,
+      "method": "cash",
+      "amount_tendered": 380,
+      "change_amount": 0,
+      "created_at": "2026-10-06 02:00:27"
+    },
+    {
+      "id": 42,
+      "order_id": 61,
+      "shift_id": 10,
+      "amount": 380,
+      "method": "card",
+      "amount_tendered": 380,
+      "change_amount": 0,
+      "created_at": "2026-10-06 03:18:27"
+    },
+    {
+      "id": 43,
+      "order_id": 63,
+      "shift_id": 11,
+      "amount": 170,
+      "method": "cash",
+      "amount_tendered": 170,
+      "change_amount": 0,
+      "created_at": "2026-10-06 21:32:08"
+    },
+    {
+      "id": 44,
+      "order_id": 64,
+      "shift_id": 11,
+      "amount": 150,
+      "method": "cash",
+      "amount_tendered": 500,
+      "change_amount": 350,
+      "created_at": "2026-10-06 21:35:52"
+    },
+    {
+      "id": 45,
+      "order_id": 65,
+      "shift_id": 11,
+      "amount": 198,
+      "method": "cash",
+      "amount_tendered": 198,
+      "change_amount": 0,
+      "created_at": "2026-10-06 22:32:37"
+    },
+    {
+      "id": 46,
+      "order_id": 67,
+      "shift_id": 11,
+      "amount": 150,
+      "method": "cash",
+      "amount_tendered": 150,
+      "change_amount": 0,
+      "created_at": "2026-10-06 23:18:59"
+    },
+    {
+      "id": 47,
+      "order_id": 66,
+      "shift_id": 11,
+      "amount": 330,
+      "method": "cash",
+      "amount_tendered": 330,
+      "change_amount": 0,
+      "created_at": "2026-10-07 00:03:26"
+    },
+    {
+      "id": 48,
+      "order_id": 69,
+      "shift_id": 11,
+      "amount": 170,
+      "method": "transfer",
+      "amount_tendered": 170,
+      "change_amount": 0,
+      "created_at": "2026-10-07 00:03:41"
+    },
+    {
+      "id": 49,
+      "order_id": 68,
+      "shift_id": 11,
+      "amount": 460,
+      "method": "cash",
+      "amount_tendered": 500,
+      "change_amount": 40,
+      "created_at": "2026-10-07 00:22:06"
+    }
+  ]
+}
