@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { api } from '../services/api';
 import { Order, PrintedTicket } from '../types';
-import { Receipt, Search, RotateCcw, Printer, X, Ban } from 'lucide-react';
+import { Receipt, Search, RotateCcw, Printer, X, Ban, Trash2 } from 'lucide-react';
 import { formatDateTime } from '../utils/dateUtils';
 import { customAlert, customConfirm } from '../utils/alert';
 
@@ -267,6 +267,24 @@ export const TransactionsView: React.FC<TransactionsViewProps> = ({ onShowTicket
                       <RotateCcw className="w-4 h-4" /> Reembolsar
                     </button>
                   )}
+                  <button 
+                    onClick={async () => {
+                      if (await customConfirm(`¿Estás seguro de eliminar el pedido #${selectedOrder.order_number}? Se borrará permanentemente de la base de datos.`)) {
+                        try {
+                          await api.deleteOrder(selectedOrder.id);
+                          customAlert('Pedido eliminado correctamente');
+                          setSelectedOrder(null);
+                          loadOrders();
+                        } catch (err: any) {
+                          customAlert(err.message || 'Error al eliminar');
+                        }
+                      }
+                    }} 
+                    className="p-2 bg-rose-950/40 border border-rose-900/60 hover:bg-rose-900/60 text-rose-400 rounded-xl transition-colors"
+                    title="Eliminar Pedido"
+                  >
+                    <Trash2 className="w-4 h-4" />
+                  </button>
                 </div>
               </div>
 

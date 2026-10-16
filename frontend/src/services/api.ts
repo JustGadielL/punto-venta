@@ -69,6 +69,7 @@ export const api = {
   closeShift: (data: { actual_cash: number; notes?: string }) => fetchJSON<{ success: boolean; shift: CashShift; ticket: any }>('/cash/close', { method: 'POST', body: JSON.stringify(data) }),
   getShiftHistory: (limit?: number) => fetchJSON<CashShift[]>(`/cash/shifts?limit=${limit || 20}`),
   getShiftDetail: (id: number) => fetchJSON<{ shift: CashShift; movements: CashMovement[]; orders: Order[] }>(`/cash/shifts/${id}`),
+  deleteShift: (id: number) => fetchJSON<{ success: boolean; message: string }>(`/cash/shifts/${id}`, { method: 'DELETE' }),
 
   // Reports
   getSalesReport: (period: string = 'day') => fetchJSON<any[]>(`/reports/sales?period=${period}`),

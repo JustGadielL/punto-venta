@@ -204,6 +204,79 @@ router.get('/cash/shifts/:id', (req, res) => {
   } catch (err: any) {
     res.status(500).json({ error: err.message });
   }
-});;
+});
+
+// --- Delete Shift & its orders ---
+router.delete('/cash/shifts/:id', (req, res) => {
+  try {
+    const { id } = req.params;
+    const shift = db.prepare('SELECT * FROM cash_shifts WHERE id = ?').get(id) as any;
+    if (!shift) return res.status(404).json({ error: 'Turno no encontrado' });
+
+    const deleteTx = db.transaction(() => {
+      // 1. Get all orders associated with this shift
+      const orders = db.prepare('SELECT id, table_id FROM orders WHERE shift_id = ?').all(id) as any[];
+
+      for (const order of orders) {
+        // Free table if assigned
+        if (order.table_id) {
+          db.prepare(`
+            UPDATE tables 
+            SET active_order_id = NULL, status = 'available', updated_at = CURRENT_TIMESTAMP 
+            WHERE id = ?
+          `).run(order.table_id);
+        }
+        // Delete modifiers
+        db.prepare(`
+          DELETE FROM order_item_modifiers 
+          WHERE order_item_id IN (SELECT id FROM order_items WHERE order_id = ?)
+        `).run(order.id);
+        // Delete items
+        db.prepare('DELETE FROM order_items WHERE order_id = ?').run(order.id);
+        // Delete payments
+        db.prepare('DELETE FROM payments WHERE order_id = ?').run(order.id);
+        // Delete printed tickets referencing this order
+        db.prepare(`
+          DELETE FROM printed_tickets 
+          WHERE reference_id = ? AND type IN ('order_receipt', 'kitchen_comanda')
+        `).run(order.id);
+        // Delete order
+        db.prepare('DELETE FROM orders WHERE id = ?').run(order.id);
+      }
+
+      // Also reset any table that might be occupied with active_order_id in this shift
+      db.prepare(`
+        UPDATE tables 
+        SET active_order_id = NULL, status = 'available', updated_at = CURRENT_TIMESTAMP 
+        WHERE active_order_id IN (SELECT id FROM orders WHERE shift_id = ?)
+      `).run(id);
+
+      // 2. Delete cash movements for this shift
+      db.prepare('DELETE FROM cash_movements WHERE shift_id = ?').run(id);
+
+      // 3. Delete printed tickets referencing this shift report
+      db.prepare(`
+        DELETE FROM printed_tickets 
+        WHERE reference_id = ? AND type = 'shift_report'
+      `).run(id);
+
+      // 4. Delete the shift
+      db.prepare('DELETE FROM cash_shifts WHERE id = ?').run(id);
+    });
+
+    deleteTx();
+
+    if (shift.status === 'open') {
+      notifyShiftUpdated(null);
+    }
+
+    res.json({
+      success: true,
+      message: `El turno #${id} y sus órdenes asociadas fueron eliminados exitosamente.`
+    });
+  } catch (err: any) {
+    res.status(500).json({ error: err.message });
+  }
+});
 
 export default router;

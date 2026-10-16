@@ -16,7 +16,8 @@ import {
   ArrowRightLeft,
   Calculator,
   X,
-  Smartphone
+  Smartphone,
+  Trash2
 } from 'lucide-react';
 import { CashShift, CashMovement, PrintedTicket } from '../types';
 import { parseLocalDate, formatTime, formatDate, formatDateTime } from '../utils/dateUtils';
@@ -74,6 +75,25 @@ export const CashView: React.FC<CashViewProps> = ({
       console.error('Error loading shift history:', err);
     } finally {
       setLoadingHistory(false);
+    }
+  };
+
+  const handleDeleteShift = async (shiftId: number) => {
+    const confirmed = await customConfirm(
+      `¿Estás seguro de ELIMINAR el turno #${shiftId}? Se borrarán permanentemente este turno y todas las órdenes de prueba registradas en él.`
+    );
+    if (!confirmed) return;
+
+    try {
+      await api.deleteShift(shiftId);
+      customAlert(`Turno #${shiftId} eliminado correctamente`);
+      onRefreshShift();
+      loadHistory();
+      if (showHistoryDetail?.shift?.id === shiftId) {
+        setShowHistoryDetail(null);
+      }
+    } catch (err: any) {
+      customAlert(err.message || 'Error al eliminar el turno');
     }
   };
 
@@ -219,6 +239,15 @@ export const CashView: React.FC<CashViewProps> = ({
               >
                 <Receipt className="w-4 h-4" />
                 Cerrar Caja (Corte)
+              </button>
+              <button
+                type="button"
+                onClick={() => handleDeleteShift(activeShift.id)}
+                className="flex-1 lg:flex-none px-3.5 py-2.5 bg-rose-950/40 hover:bg-rose-900/60 border border-rose-800/60 text-rose-300 rounded-2xl text-xs font-bold flex items-center justify-center gap-1.5 transition-colors"
+                title="Eliminar este turno y sus órdenes de prueba"
+              >
+                <Trash2 className="w-4 h-4 text-rose-400" />
+                Eliminar Turno
               </button>
             </>
           ) : (
@@ -733,7 +762,16 @@ export const CashView: React.FC<CashViewProps> = ({
               <div><span className="font-bold text-slate-400">Dif. de Caja:</span> <span className={`font-bold ${showHistoryDetail.shift.difference >= 0 ? 'text-emerald-400' : 'text-rose-400'}`}>${showHistoryDetail.shift.difference?.toFixed(2) || '0.00'}</span></div>
             </div>
 
-            <div className="flex justify-end gap-2 mt-2">
+            <div className="flex justify-between items-center gap-2 mt-2 pt-3 border-t border-slate-800">
+              <button
+                type="button"
+                onClick={() => handleDeleteShift(showHistoryDetail.shift.id)}
+                className="px-3.5 py-2 bg-rose-950/40 hover:bg-rose-900/60 border border-rose-900/60 text-rose-400 rounded-xl text-xs font-bold flex items-center gap-1.5 transition-colors"
+                title="Eliminar este turno y sus órdenes de prueba"
+              >
+                <Trash2 className="w-4 h-4" />
+                Eliminar Turno
+              </button>
               <button
                 onClick={async () => {
                   try {

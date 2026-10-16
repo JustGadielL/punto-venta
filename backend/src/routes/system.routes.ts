@@ -187,9 +187,23 @@ router.post('/system/restore', (req, res) => {
 
       // 9. Shifts & Movements
       if (Array.isArray(backup.cash_shifts)) {
-        const stmt = db.prepare('INSERT INTO cash_shifts (id, cashier_name, opened_at, closed_at, initial_amount, total_sales, total_cash_sales, total_card_sales, total_transfer_sales, total_delivery_sales, total_in_movements, total_out_movements, expected_cash, actual_cash, difference, status, notes) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)');
+        const stmt = db.prepare(`
+          INSERT INTO cash_shifts (
+            id, cashier_name, opened_at, closed_at, initial_amount, final_amount,
+            expected_cash, actual_cash, difference, total_sales, total_cash_sales,
+            total_card_sales, total_transfer_sales, total_delivery_sales,
+            total_in_movements, total_out_movements, total_tips, notes, status
+          ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+        `);
         for (const s of backup.cash_shifts) {
-          stmt.run(s.id, s.cashier_name, s.opened_at, s.closed_at, s.initial_amount || 0, s.total_sales || 0, s.total_cash_sales || 0, s.total_card_sales || 0, s.total_transfer_sales || 0, s.total_delivery_sales || 0, s.total_in_movements || 0, s.total_out_movements || 0, s.expected_cash || 0, s.actual_cash, s.difference, s.status || 'closed', s.notes || '');
+          stmt.run(
+            s.id, s.cashier_name, s.opened_at, s.closed_at, s.initial_amount || 0,
+            s.final_amount ?? null, s.expected_cash ?? null, s.actual_cash ?? null,
+            s.difference ?? null, s.total_sales || 0, s.total_cash_sales || 0,
+            s.total_card_sales || 0, s.total_transfer_sales || 0, s.total_delivery_sales || 0,
+            s.total_in_movements || 0, s.total_out_movements || 0, s.total_tips || 0,
+            s.notes || '', s.status || 'closed'
+          );
         }
       }
 
@@ -209,9 +223,9 @@ router.post('/system/restore', (req, res) => {
       }
 
       if (Array.isArray(backup.order_items)) {
-        const stmt = db.prepare('INSERT INTO order_items (id, order_id, product_id, product_name, quantity, unit_price, notes, status, is_kitchen, is_printed_kitchen) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)');
+        const stmt = db.prepare('INSERT INTO order_items (id, order_id, product_id, product_name, quantity, unit_price, notes, is_printed_kitchen, status, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)');
         for (const oi of backup.order_items) {
-          stmt.run(oi.id, oi.order_id, oi.product_id, oi.product_name, oi.quantity, oi.unit_price, oi.notes || '', oi.status || 'delivered', oi.is_kitchen ?? 1, oi.is_printed_kitchen ?? 1);
+          stmt.run(oi.id, oi.order_id, oi.product_id, oi.product_name, oi.quantity, oi.unit_price, oi.notes || '', oi.is_printed_kitchen ?? 1, oi.status || 'delivered', oi.created_at || new Date().toISOString());
         }
       }
 
@@ -223,9 +237,9 @@ router.post('/system/restore', (req, res) => {
       }
 
       if (Array.isArray(backup.payments)) {
-        const stmt = db.prepare('INSERT INTO payments (id, order_id, method, amount, amount_tendered, change_amount, reference, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?)');
+        const stmt = db.prepare('INSERT INTO payments (id, order_id, shift_id, amount, method, amount_tendered, change_amount, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?)');
         for (const p of backup.payments) {
-          stmt.run(p.id, p.order_id, p.method, p.amount, p.amount_tendered, p.change_amount, p.reference, p.created_at);
+          stmt.run(p.id, p.order_id, p.shift_id, p.amount, p.method, p.amount_tendered || p.amount, p.change_amount || 0, p.created_at || new Date().toISOString());
         }
       }
 

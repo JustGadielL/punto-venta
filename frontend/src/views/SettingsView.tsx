@@ -95,16 +95,24 @@ export const SettingsView: React.FC = () => {
       setRestoreMessage(null);
       const reader = new FileReader();
       reader.onload = async (event) => {
+        let backupData: any;
         try {
           const content = event.target?.result as string;
-          const backupData = JSON.parse(content);
+          backupData = JSON.parse(content);
+        } catch (parseErr: any) {
+          customAlert('El archivo seleccionado no tiene un formato JSON válido.');
+          setIsRestoring(false);
+          return;
+        }
+
+        try {
           const res = await api.restoreBackup(backupData);
           setRestoreMessage(res.message || '¡Respaldo restaurado con éxito!');
           setTimeout(() => {
             window.location.reload();
           }, 1500);
-        } catch (parseErr: any) {
-          customAlert('El archivo seleccionado no es un formato JSON de respaldo válido.');
+        } catch (apiErr: any) {
+          customAlert(apiErr.message || 'Error al restaurar el respaldo en el servidor');
           setIsRestoring(false);
         }
       };
