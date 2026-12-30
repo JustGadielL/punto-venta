@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react';
-import { BarChart3, Calendar, DollarSign, ArrowRightLeft, CreditCard, Banknote, ShoppingBag, Smartphone, CheckCircle2 } from 'lucide-react';
+import { BarChart3, Calendar, DollarSign, ArrowRightLeft, CreditCard, Banknote, ShoppingBag, Smartphone, CheckCircle2, Download } from 'lucide-react';
 import { api } from '../services/api';
+import { exportSalesReportToExcel } from '../utils/exportExcel';
 
 export const ReportsView: React.FC = () => {
   const [reportData, setReportData] = useState<any[]>([]);
@@ -89,6 +90,38 @@ export const ReportsView: React.FC = () => {
     return `Año: ${label}`;
   };
 
+  const handleDownloadExcel = () => {
+    if (reportData.length === 0) return;
+    const currentPeriodObj = periods.find(p => p.id === period);
+    const periodLabel = currentPeriodObj ? currentPeriodObj.label : 'Diario';
+    const periodColumnHeader =
+      period === 'day'
+        ? 'Día / Fecha'
+        : period === 'week'
+          ? 'Rango Semanal'
+          : period === 'month'
+            ? 'Mes'
+            : 'Año';
+
+    exportSalesReportToExcel({
+      period,
+      periodLabel,
+      periodColumnHeader,
+      scopeTitle: periodSubtitle(),
+      viewAll,
+      activeMetrics,
+      rows: reportData.map((row) => ({
+        displayLabel: formatDisplayPeriod(period, row),
+        total_orders: row.total_orders || 0,
+        cash_sales: row.cash_sales || 0,
+        card_sales: row.card_sales || 0,
+        transfer_sales: row.transfer_sales || 0,
+        delivery_sales: row.delivery_sales || 0,
+        total_sales: row.total_sales || 0,
+      })),
+    });
+  };
+
   return (
     <div className="h-full flex flex-col bg-slate-900 p-4 md:p-6 overflow-hidden max-w-7xl mx-auto w-full">
       {/* View Header */}
@@ -151,9 +184,9 @@ export const ReportsView: React.FC = () => {
               </div>
             </div>
 
-            {/* Toggle between specific period and total accumulation */}
+            {/* Toggle between specific period and total accumulation + Excel export */}
             {reportData.length > 0 && (
-              <div className="flex items-center gap-2 shrink-0">
+              <div className="flex items-center gap-2 shrink-0 flex-wrap">
                 <button
                   type="button"
                   onClick={() => {
@@ -172,6 +205,16 @@ export const ReportsView: React.FC = () => {
                 >
                   <BarChart3 className="w-3.5 h-3.5" />
                   <span>{viewAll ? 'Viendo Acumulado Total' : 'Ver Acumulado Total'}</span>
+                </button>
+
+                <button
+                  type="button"
+                  onClick={handleDownloadExcel}
+                  className="px-3.5 py-2 rounded-xl text-xs font-bold transition-all flex items-center gap-2 border bg-emerald-600 border-emerald-500 text-white hover:bg-emerald-500 shadow-md shadow-emerald-900/30 cursor-pointer"
+                  title="Descargar informe en formato Excel (.xlsx)"
+                >
+                  <Download className="w-3.5 h-3.5" />
+                  <span>Descargar Excel (.xlsx)</span>
                 </button>
               </div>
             )}
